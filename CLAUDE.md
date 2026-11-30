@@ -22,6 +22,7 @@ Toda estrategia, script o cambio se diseña para que **ningún lead se frene**. 
 - La hoja es la que ve los WhatsApp directos: en las páginas, WhatsApp se abre primero y dejar datos es opcional, así que Resend no ve a la mayoría.
 - Si falta una fuente, el corte lo dice claro («falta la hoja de vendedores») y se pide; nunca se da un total como completo sin las tres.
 - En los archivos del repositorio, la hoja se resume sin nombres ni teléfonos (marca, canal, campaña probable y calificación).
+- Las tarjetas o tareas a nombre de «Prueba IA» en el tablero (pruebas de Rodolfo con Esmeralda y los mensajes automáticos, desde el 28 nov 2026) no son leads: no se cuentan en ningún corte.
 
 ## Lenguaje profesional en cortes y reportes
 - Un aviso que no es de un cliente real (nombre ofensivo, datos falsos, prueba) se llama **«registro no válido»** con la razón breve: «nombre ofensivo, no es cliente», «datos incompletos», «uso doméstico». **Nunca** «de broma» ni otras palabras coloquiales, tampoco en el chat.
