@@ -19,7 +19,10 @@ Base: `campanas/2026-11-27-retroalimentacion-palabras-clave.md` y el Excel `repo
 | 2. ¿Qué significa «CA» en la columna M (5 palabras)? | No se tocan |
 | 3. «Barrera sanitaria» y «túnel de lavado ropa»: Gamesail ya tiene la primera y Kingstar ya tiene la segunda. ¿Las compra Girbau o se quedan donde están? | No se agregan en Girbau, para que las marcas no compitan entre sí |
 
-## Paso 1 · Martes 1 dic: agregar (las 5 cuentas, un script)
+## Paso 1 · Agregar (las 5 cuentas, un script) — HECHO el lunes 30 nov
+
+**Ejecutado y verificado el 30 nov:** las 25 palabras están encendidas y en revisión de Google (Girbau 12, Kingstar 8, Gamesail 3, Quick Laundry 2). No se pausó nada.
+
 
 | Marca | Palabras nuevas (frase, salvo QL) | Dónde |
 |---|---|---|
