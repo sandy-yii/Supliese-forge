@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Corte del fin de semana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Layout: una columna de lectura; tres tarjetas para comparar opciones, tabla por marca, listas de acciones */
+:root{
+  --bg:#f5f7fa; --surface:#ffffff; --ink:#1b2230; --mute:#5a6475; --line:#e1e5ec;
+  --good:#1a8a52; --good-bg:#e4f4eb; --warn:#a3520c; --warn-bg:#fcefe1; --info:#2a5fa8; --info-bg:#e6eefa;
+  --ql:#2a78d6; --ks:#eb6834; --ls:#1baf7a; --gb:#c98500; --gs:#d55181;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"Source Sans 3","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12161d; --surface:#1b212b; --ink:#e8ecf2; --mute:#a0a9b8; --line:#2c3441;
+  --good:#4cc786; --good-bg:#183326; --warn:#f0a35e; --warn-bg:#3a2a1a; --info:#8db4ec; --info-bg:#1b2840;
+  --ql:#3987e5; --ks:#d95926; --ls:#199e70; --gb:#c98500; --gs:#d55181; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12161d; --surface:#1b212b; --ink:#e8ecf2; --mute:#a0a9b8; --line:#2c3441;
+  --good:#4cc786; --good-bg:#183326; --warn:#f0a35e; --warn-bg:#3a2a1a; --info:#8db4ec; --info-bg:#1b2840;
+  --ql:#3987e5; --ks:#d95926; --ls:#199e70; --gb:#c98500; --gs:#d55181; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding-block:36px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:34px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(28px,5vw,40px)}h2{font-size:24px}h3{font-size:19px}
+.eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);font-weight:700;margin:0 0 6px}
+.lead{color:var(--mute);margin:8px 0 0;max-width:64ch}
+section{display:grid;gap:12px}
+.promise{background:var(--warn-bg);border:1px solid var(--warn);border-radius:12px;padding:16px 18px;display:grid;gap:6px}
+.promise p{margin:0}
+.promise .t{font-family:var(--display);font-size:21px;color:var(--warn);font-weight:700}
+.callout{background:var(--info-bg);border-radius:12px;padding:14px 16px;display:grid;gap:6px}
+.callout p{margin:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.opt{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px;align-content:start;min-width:0}
+.opt.main{border:2px solid var(--good)}
+.opt h3{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.opt dl{margin:0;display:grid;gap:8px}
+.opt dt{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.opt dd{margin:0;font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15}
+.opt dd small{display:block;font-size:14.5px;font-weight:400;color:var(--mute);line-height:1.4}
+.opt.main dd.esp{color:var(--good)}
+.chip{display:inline-block;font-size:12.5px;font-weight:700;border-radius:20px;padding:2px 10px;white-space:nowrap;font-family:var(--body)}
+.ok{background:var(--good-bg);color:var(--good)}.inf{background:var(--info-bg);color:var(--info)}.mute{background:var(--bg);color:var(--mute);border:1px solid var(--line)}
+.tbl{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:680px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);font-size:16px;vertical-align:top}
+th{font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);font-weight:600}
+th.grp{text-align:center;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;white-space:nowrap}
+td.sep,th.sep{border-left:1px solid var(--line)}
+tfoot td{font-weight:700;border-top:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:middle}
+.note{color:var(--mute);font-size:15px;margin:0;max-width:72ch}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:14px}
+.two article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:8px;align-content:start;min-width:0}
+.two ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.two li span{color:var(--mute)}
+ul.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ul.list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+ul.list b{display:block}
+ul.list span{color:var(--mute);font-size:15.5px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+ol.steps>li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 58px;position:relative;counter-increment:s}
+ol.steps>li::before{content:counter(s);position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--info-bg);color:var(--info);font-weight:700;display:grid;place-items:center;font-size:15px}
+ol.steps b{display:block}
+ol.steps span{color:var(--mute);font-size:15.5px}
+.kw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:14px}
+.kw article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:8px;align-content:start;min-width:0}
+.kw table{min-width:0}
+.kw th,.kw td{padding:6px 0;font-size:15.5px}
+.kw td.num,.kw th.num{padding-left:12px}
+.kw .sub{color:var(--mute);font-size:14.5px;margin:0}
+.kw h3{display:flex;align-items:center}
+.look{background:var(--warn-bg);color:var(--warn)}
+.neg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.neg article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:grid;gap:6px;align-content:start;min-width:0}
+.neg b{display:block}
+.neg span{color:var(--mute);font-size:15px}
+@media (max-width:480px){body{font-size:16px}.opt dd{font-size:24px}}
+</style>
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi .n{font-family:var(--display);font-size:34px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{color:var(--mute);font-size:15px}
+ul{margin:0;padding-left:20px;display:grid;gap:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<p class="eyebrow">Grupo Supliese · corte interno</p>
+<h1>Corte del viernes 27 al domingo 29 de noviembre</h1>
+<p class="lead">Google Ads (días cerrados, leídos el lunes 30) y avisos de la página (Resend). <b>Falta la hoja de vendedores</b> del viernes en la noche, sábado y domingo: el total no está completo. Sin datos personales.</p>
+</header>
+
+<div class="promise"><p class="t">Dos pausas sin OK desde la app</p>
+<p>El <b>sábado 28 a las 7:43 p.m.</b>, desde la app del celular con gamesailmx@gmail.com, se pausaron <b>«Lavadoras para ropa y sábanas»</b> de Gamesail (41 contactos de Google en 30 días) y el grupo <b>«Lavadoras para lavandería»</b> de Quick Laundry (50 contactos). Siguen pausados. El domingo Gamesail tuvo 0 contactos en Google y 0 avisos.</p></div>
+
+<section class="kpis">
+<div class="kpi"><div class="n">9</div><div class="l">avisos válidos en Resend</div></div>
+<div class="kpi"><div class="n">25</div><div class="l">contactos que registró Google</div></div>
+<div class="kpi"><div class="n">546</div><div class="l">clics en los tres días</div></div>
+<div class="kpi"><div class="n">$4,496</div><div class="l">gasto en los tres días</div></div>
+</section>
+
+<section>
+<h2>Día por día</h2>
+<div class="tbl"><table>
+<thead><tr><th></th><th class="num">Viernes</th><th class="num">Sábado</th><th class="num">Domingo</th><th class="num">Total</th></tr></thead>
+<tbody>
+<tr><td>Avisos en Resend</td><td class="num">4</td><td class="num">4</td><td class="num">1</td><td class="num"><b>9</b></td></tr>
+<tr><td>Contactos en Google</td><td class="num">6</td><td class="num">13</td><td class="num">6</td><td class="num"><b>25</b></td></tr>
+<tr><td>Clics</td><td class="num">176</td><td class="num">215</td><td class="num">155</td><td class="num">546</td></tr>
+<tr><td>Gasto</td><td class="num">$1,649</td><td class="num">$1,656</td><td class="num">$1,191</td><td class="num">$4,496</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2>Por marca</h2>
+<div class="tbl"><table>
+<thead><tr><th>Marca</th><th class="num">Resend</th><th class="num">Google</th><th class="num">Clics</th><th class="num">Gasto</th></tr></thead>
+<tbody>
+<tr><td><span class="dot" style="background:var(--gs)"></span>Gamesail</td><td class="num"><b>6</b></td><td class="num">9 <span class="chip look">dom 0</span></td><td class="num">237</td><td class="num">$1,376</td></tr>
+<tr><td><span class="dot" style="background:var(--ql)"></span>Quick Laundry</td><td class="num">2</td><td class="num">8</td><td class="num">126</td><td class="num">$1,104</td></tr>
+<tr><td><span class="dot" style="background:var(--ks)"></span>Kingstar</td><td class="num">1</td><td class="num">6</td><td class="num">65</td><td class="num">$1,321</td></tr>
+<tr><td><span class="dot" style="background:var(--ls)"></span>Laundry Solutions</td><td class="num">0</td><td class="num">1</td><td class="num">28</td><td class="num">$231</td></tr>
+<tr><td><span class="dot" style="background:var(--gb)"></span>Girbau</td><td class="num">0</td><td class="num">1</td><td class="num">90</td><td class="num">$465</td></tr>
+</tbody>
+<tfoot><tr><td>Suma de las 5 marcas</td><td class="num">9</td><td class="num">25</td><td class="num">546</td><td class="num">$4,496</td></tr></tfoot>
+</table></div>
+</section>
+
+<section>
+<h2>Avisos de Resend</h2>
+<div class="tbl"><table>
+<thead><tr><th>Día y hora</th><th>Marca</th><th>Qué pidió</th><th>Origen</th></tr></thead>
+<tbody><tr><td>Vie 11:09 a.m.</td><td><span class="dot" style="background:var(--gs)"></span>Gamesail</td><td>Condominios en Mazatlán · lavadora 30 kg</td><td>Anuncio</td></tr><tr><td>Vie 5:09 p.m.</td><td><span class="dot" style="background:var(--gs)"></span>Gamesail</td><td><b>Lavandería para hoteles, Puebla · lavadora 150 kg</b> («Por capacidad»)</td><td>Anuncio</td></tr><tr><td>Vie 7:26 p.m.</td><td><span class="dot" style="background:var(--gs)"></span>Gamesail</td><td>WhatsApp · cotizar lavadoras industriales</td><td>Búsqueda o directo</td></tr><tr><td>Vie 8:05 p.m.</td><td><span class="dot" style="background:var(--gs)"></span>Gamesail</td><td>Otro negocio, Hidalgo · lavadora 17 kg («Para ropa»)</td><td>Anuncio</td></tr><tr><td>Sáb 3:52 p.m.</td><td><span class="dot" style="background:var(--ql)"></span>Quick Laundry</td><td>Lavadora y secadora LG 10 kg · marcó «Casa o uso personal» <span class="chip look">probable uso doméstico</span></td><td>Anuncio</td></tr><tr><td>Sáb 4:05 p.m.</td><td><span class="dot" style="background:var(--gs)"></span>Gamesail</td><td><b>Lavandería industrial, Michoacán · lavadora 30 kg</b> («Para ropa»)</td><td>Anuncio</td></tr><tr><td>Sáb 6:03 p.m.</td><td><span class="dot" style="background:var(--ks)"></span>Kingstar</td><td>Saltillo · secadora para 4 a 6 cobertores</td><td>Anuncio</td></tr><tr><td>Sáb 7:17 p.m.</td><td><span class="dot" style="background:var(--gs)"></span>Gamesail</td><td><b>CDMX · 5 lavadoras de 50 kg</b> («Por capacidad»)</td><td>Anuncio</td></tr><tr><td>Dom 6:58 p.m.</td><td><span class="dot" style="background:var(--ql)"></span>Quick Laundry</td><td><b>Autoservicio nuevo, Puebla · 3 lavadoras LG 15 kg + 3 secadoras 13 kg</b></td><td>Anuncio</td></tr></tbody></table></div>
+<p class="note">Hoja del viernes en la tarde (parcial): Gamesail 2, Kingstar 1, Laundry Solutions 3.</p>
+</section>
+
+<section>
+<h2>Lo que dice el fin de semana</h2>
+<ul class="list">
+<li><b><span class="dot" style="background:var(--gs)"></span>Gamesail: su mejor racha, hasta la pausa.</b><span>Viernes y sábado: 9 contactos en Google y 6 avisos, varios de empresa (hoteles, lavandería industrial, 5 lavadoras de 50 kg). Domingo, sin «Para ropa»: 0.</span></li>
+<li><b><span class="dot" style="background:var(--ql)"></span>Quick Laundry siguió trayendo</b><span>8 en Google y un autoservicio nuevo con 6 equipos, aun sin su grupo principal desde el sábado en la noche.</span></li>
+<li><b><span class="dot" style="background:var(--ks)"></span>Kingstar: 6 contactos, caro pero trae</b><span>Casi todo de «Alta capacidad»: $1,321 en 65 clics.</span></li>
+<li><b><span class="dot" style="background:var(--gb)"></span>Girbau: 90 clics, 1 contacto</b><span>Casi todo es Máximo rendimiento.</span></li>
+<li><b><span class="dot" style="background:var(--ls)"></span>Laundry Solutions: tranquilo</b><span>1 contacto.</span></li>
+</ul>
+</section>
+
+<section>
+<h2>Qué sigue</h2>
+<ol class="steps">
+<li><b>Hoy, con OK: reactivar lo pausado</b><span>«Para ropa» (Gamesail) y «Lavadoras para lavandería» (Quick Laundry), con el script de Vista previa y deshacer.</span></li>
+<li><b>Averiguar quién usa la app</b><span>Con gamesailmx@gmail.com: 4 cambios sin OK en una semana.</span></li>
+<li><b>Hoja de vendedores</b><span>Viernes en la noche, sábado y domingo, para cerrar el corte con las tres fuentes.</span></li>
+<li><b>Eduardo</b><span>Confirmar si el aviso del sábado (LG 10 kg, «Casa o uso personal») es uso doméstico.</span></li>
+</ol>
+</section>
+<p class="note">Fuentes: Google Ads (conector TrueClicks, solo lectura) y avisos de la página (Resend, solo lectura). Falta la hoja de vendedores. Sin datos personales.</p>
+</div>
+</body>
+</html>
