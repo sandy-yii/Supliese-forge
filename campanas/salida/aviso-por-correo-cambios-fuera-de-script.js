@@ -1,5 +1,7 @@
 // AVISO POR CORREO: CAMBIOS HECHOS FUERA DE NUESTROS SCRIPTS (desde el 30 nov 2026)
 // Se instala UNA VEZ dentro de cada una de las 5 cuentas y se programa "Cada hora".
+// PARA QUE: que te enteres cuando ALGUIEN MAS mueve algo. Como todos entran con la misma cuenta de Google, Google no dice
+//   que dispositivo fue; por eso avisa de TODO lo que no se hizo con nuestros scripts (si lo hiciste tu a mano, lo reconoces).
 // QUE HACE: revisa el historial de cambios de la cuenta. Si alguien cambio algo desde la app del celular, desde la pagina
 //   de Google Ads, desde Google Ads Editor o si Google aplico algo solo, te manda un correo con que cambio, en que
 //   campana o grupo, a que hora, con que cuenta de Google y desde donde. Las PAUSAS van marcadas como ALERTA.
@@ -54,7 +56,7 @@ function main() {
       ' | desde ' + (DESDE[tipo] || tipo || 'desconocido') + ' | cuenta de Google: ' + (e.userEmail || 'sin dato'));
   }
   if (!lineas.length) { Logger.log('Sin cambios fuera de nuestros scripts en ' + (PRUEBA ? 'los ultimos 3 dias' : 'la ultima hora') + '. No se manda correo.'); return; }
-  var asunto = (alertas ? 'ALERTA: ' + alertas + ' cambio(s) importante(s) en ' : 'Aviso: cambios en ') + marca + ' hechos fuera de los scripts' + (PRUEBA ? ' (PRUEBA)' : '');
+  var asunto = (alertas ? 'ALERTA' : 'AVISO') + ': alguien cambio algo en ' + marca + ' (' + lineas.length + ' cambio(s)' + (alertas ? ', ' + alertas + ' importante(s)' : '') + ')' + (PRUEBA ? ' - PRUEBA' : '');
   var cuerpo = 'Cuenta: ' + marca + ' (' + cid + ')\nPeriodo: ' + (PRUEBA ? 'ultimos 3 dias (prueba)' : 'ultima hora') + '\n\n' + lineas.join('\n') +
     '\n\nNadie cambio nada de regreso: este aviso solo informa. Si no lo reconoces, revisa los dispositivos de la cuenta de Google.';
   Logger.log(asunto); lineas.forEach(function (l) { Logger.log('  ' + l); });
