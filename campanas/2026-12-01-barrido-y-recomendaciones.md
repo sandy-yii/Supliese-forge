@@ -1,0 +1,55 @@
+# Barrido de las 5 cuentas y recomendaciones para más leads (1 dic 2026)
+
+Datos: últimos 7 días (24–30 nov), Google Ads vía TrueClicks.
+
+## Estado
+
+- **Todo funciona:** campañas encendidas, sin anuncios ni palabras rechazadas y sin cambios de nadie más.
+- **Kingstar «Alta capacidad»:** ya tiene la cartera «Maximizar el valor de conversión» con tope de $50. Sigue elegible y con el mismo presupuesto. **No se toca en 7 a 10 días.**
+- Las 25 palabras nuevas del 30 nov siguen en revisión.
+
+## Dónde se pierden leads (7 días)
+
+| Marca | Campaña | Contactos Google | Costo por contacto | Búsquedas perdidas por presupuesto |
+|---|---|---|---|---|
+| Quick Laundry | Equipo para lavandería | 7 | $266 | **90%** |
+| Quick Laundry | Autoservicio y monedas | 4 | **$81** | 26% |
+| Quick Laundry | Search Marcas | 4 | **$80** | 35% |
+| Quick Laundry | Emprendimiento | 0 | — | 26% |
+| Gamesail | Para ropa y sábanas | 11.5 | $121 | 16% |
+| Gamesail | Por capacidad y precio | 6.5 | $126 | **29%** |
+| Gamesail | Secadoras | 2 | $250 | 19% |
+| Gamesail | Hoteles y hospitales | 0 | ($545 gastados) | 0% |
+| Gamesail | Mangles y planchado | 0 | ($318 gastados) | 0% |
+| Gamesail | Competencia depurada | 0 | ($296 gastados) | 25% |
+| Kingstar | Alta capacidad | 7 | $306 | 18% |
+| Kingstar | Hotelera e institucional | 3 | $226 | 23% |
+| Kingstar | 20 a 45 kg | 1 | **$66** | 16% (presupuesto de $6 al día) |
+| Kingstar | Túnel de lavado | 0 | ($118 gastados de $70 al día) | 0% |
+| Girbau | Máximo rendimiento | 4 | $192 | — |
+| Girbau | Marca Girbau | 2 | $302 | **68%** |
+| Girbau | Por capacidad y sector | 1 | **$40** | 19% (presupuesto de $3 al día) |
+| Laundry Solutions | Servicio técnico | 3 | $150 | 19% |
+| Laundry Solutions | Reparación y mantenimiento | 3 | $120 | 21% |
+
+## Recomendaciones (mismo dinero, con la regla de oro)
+
+1. **Medición: lo que más leads daría.** Google solo ve 1 de cada 3 contactos y puja con esa información incompleta. Con Rodolfo:
+   - consentimiento avanzado de las cookies;
+   - importar al tablero los leads, Calificado y Ganada.
+2. **Mover presupuesto a lo que trae más barato**, dentro de cada marca y sin subir el total (±20%):
+   - **Quick Laundry:** de «Equipo» ($266 por contacto) a «Autoservicio» y «Search Marcas» (~$80 por contacto), +20% cada una.
+   - **Gamesail:** de «Mangles» (0 contactos en 7 días) a «Por capacidad», que pierde 29% por presupuesto. «Mangles» baja 20% y sigue encendida (trajo contactos en el mes).
+   - **Kingstar:** de «Túnel de lavado», que no gasta todo su presupuesto, a «20 a 45 kg», que tiene $6 al día y el contacto más barato. Con ±20% casi no se mueve, así que hace falta **OK para una excepción**: pasarla a unos $20 al día, sacándolo de «Túnel».
+   - **Girbau:** nada, como pediste. Más adelante, «Por capacidad y sector» ($3 al día, contacto a $40) sería la candidata.
+3. **Gamesail «Hoteles y hospitales»:** el tope por clic de $20 a $24 se pospone. Esta semana gastó $545 sin contactos, así que no conviene subirle el precio del clic ahora.
+4. **Gamesail, filtro de uso de casa:** un anuncio nuevo y un texto en la página que digan «equipo para negocio». Es sobre todo para la lavadora de 17 kg: 4 registros para casa en 5 días. No sube los leads, pero sí la calidad.
+5. **Las campañas de $1 a $6 al día que no salen** (Marca CLM, Marca Quick Laundry, Girbau Smart Plus y Servicio técnico Girbau, y las de Laundry Solutions) casi no se muestran. Se revisan después, sin prisa.
+
+## Calendario propuesto (un cambio por cuenta al día)
+
+| Día | Gamesail | Quick Laundry | Kingstar | Girbau | Laundry Solutions |
+|---|---|---|---|---|---|
+| Mié 2 | presupuesto: Mangles → Por capacidad | presupuesto: Equipo → Autoservicio y Marcas | 20 a 45 kg (si hay OK de excepción) | — | — |
+| Jue 3 | paso 3 de palabras (pausas sin contactos) | paso 3 | paso 3 (fuera de «Alta capacidad») | paso 3 | paso 3 |
+| Vie 4 | medir | medir | medir | medir | medir |
