@@ -2,8 +2,8 @@
 // Pegar dentro de la cuenta Kingstar (993-525-8739). Vista previa, OK de Sandy y Ejecutar.
 // POR QUE: la campana puja con "Maximizar el valor de conversion" SIN tope y el clic se encarecio:
 //   de $15-21 (24-26 nov) a $39 (27 nov), $38 (30 nov) y ~$127 (1 dic).
-// QUE HACE: crea una estrategia de cartera del MISMO tipo ("Maximizar el valor de conversion") con tope de $45 por clic
-//   y se la pone a esa campana. Sigue buscando contactos igual; solo deja de pagar clics de mas de $45.
+// QUE HACE: crea una estrategia de cartera del MISMO tipo ("Maximizar el valor de conversion") con tope de $50 por clic
+//   y se la pone a esa campana. Sigue buscando contactos igual; solo deja de pagar clics de mas de $50.
 //   No toca presupuesto, palabras, anuncios ni otras campanas. No pausa nada.
 // SEGURO: si ya hubo un cambio HOY en Kingstar (sin contar fotos), no hace nada. Si la campana ya usa una cartera, no la toca.
 // DESHACER: pon DESHACER = true y Ejecutar: la campana vuelve a "Maximizar el valor de conversion" sin tope, como estaba.
@@ -11,7 +11,7 @@
 var CUENTA = '993-525-8739';
 var CAMPANA = 'AB \u00b7 Alta capacidad 60 kg o m\u00e1s';
 var ESTRATEGIA = 'AB \u00b7 Alta capacidad con tope por clic';
-var TOPE = 45;
+var TOPE = 50;
 var DESHACER = false;
 
 function leer(q) { var out = []; var it = AdsApp.search(q); while (it.hasNext()) out.push(it.next()); return out; }

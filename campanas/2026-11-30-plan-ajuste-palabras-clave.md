@@ -56,6 +56,7 @@ Base: `campanas/2026-11-27-retroalimentacion-palabras-clave.md` y el Excel `repo
 | Laundry Solutions | 14 | todas con 0 o 1 clic |
 | Girbau | 6 | 12 y 14 kg (Girbau no vende esas medidas) |
 
+- **Actualización 1 dic (Kingstar):** las palabras de «Alta capacidad 60 kg o más» **no se pausan esta semana**, para no alargar el aprendizaje de la campaña después del tope por clic. Van la semana siguiente.
 - **Actualización 1 dic:** «secadoras industriales» (Gamesail) **sale de la lista**: el lunes 30 llegó por Resend un lead de lavandería industrial desde la página de Secadoras.
 - **Seguro del script:** antes de pausar, revisa otra vez los últimos 30 días. Si una palabra trajo aunque sea 1 contacto en Google, **no la pausa** y la reporta.
 - Antes de correrlo se revisa Resend: si algún aviso vino de esa palabra o página, también se queda.
