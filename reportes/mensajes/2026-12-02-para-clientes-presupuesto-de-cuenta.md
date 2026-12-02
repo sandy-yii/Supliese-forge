@@ -37,6 +37,6 @@ El dinero se movió hacia lo que más contactos trae, con el mismo presupuesto t
 • *Gamesail:* más presupuesto a «Lavadoras por capacidad», que es la que trae contactos más baratos.
 • *Todas:* 25 palabras nuevas que pidieron los vendedores.
 
-Sobre Quick Laundry y Girbau: en las últimas semanas, Google subió lo que cobra por clic en esas búsquedas (en Quick Laundry pasó de unos $7 a unos $17). Por eso, con el mismo dinero, llegaban menos visitas. Los ajustes de esta semana van a eso. Además, Quick Laundry no tiene anuncios desde ayer en la tarde, y eso también explica los días flojos.
+Sobre Quick Laundry y Girbau: en las últimas semanas, Google subió lo que cobra por clic en esas búsquedas (en la campaña principal de Quick Laundry pasó de unos $7 en octubre a unos $17). Por eso, con el mismo dinero, llegaban menos visitas. Los ajustes de esta semana van a eso. Además, Quick Laundry no tiene anuncios desde ayer en la tarde, y eso también explica los días flojos.
 
 Medimos el resultado contra el promedio de cada marca y les comparto cómo va.
