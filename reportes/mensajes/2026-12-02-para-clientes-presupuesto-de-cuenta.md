@@ -18,14 +18,12 @@ Esto no es gasto extra: es el mismo gasto diario de siempre, que ya se venía pa
 
 *3. El saldo de las otras marcas*
 Al ritmo de inversión actual, el saldo alcanza aproximadamente:
+• Gamesail: hasta el sábado 5 de diciembre (hoy la pasamos a prepago, igual que las demás)
 • Kingstar: hasta el 13 de diciembre
 • Girbau: hasta el 18 de diciembre
 • Laundry Solutions: hasta fines de enero
-• Gamesail: no funciona con saldo, no se detiene
 
-*Para que no vuelva a pasar*, les proponemos una de dos:
-• Pasar las cuentas a *pagos automáticos* con tarjeta, como Gamesail: Google cobra lo que se va gastando y la cuenta no se detiene.
-• O seguir en prepago con un aviso: les avisamos unos días antes de que se acabe el saldo de cada marca.
+*Para que no vuelva a pasar*, desde hoy nos llega un aviso por correo el día 25 de cada mes para recordar el depósito, y otro urgente si a alguna marca le quedan 5 días de saldo o menos.
 
 *4. Ajustes de esta semana (sin gastar más)*
 El dinero se movió hacia lo que más contactos trae, con el mismo presupuesto total:
