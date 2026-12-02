@@ -63,6 +63,8 @@ Datos: últimos 7 días (24–30 nov), Google Ads vía TrueClicks.
 ## ⚠️ 2 dic: Quick Laundry sin anuncios desde el 1 dic a las 4 p.m.
 
 - **Causa:** el **presupuesto de la cuenta** (Facturación → Presupuestos de la cuenta) llegó a su límite de gasto. Lo gastado ya iguala el límite. No es una campaña ni un script: Google detiene toda la cuenta.
+  - Ese presupuesto no es mensual: es una **bolsa total** que empezó el 26 may 2024, sin fecha de fin, y suma todo lo gastado desde entonces. Se acabó la bolsa.
+  - Pertenece al perfil de pagos de Supliese (facturación mensual). No hay ninguna solicitud de aumento pendiente.
 - **Arreglo:** quien maneja la facturación de Supliese tiene que **subir el límite** de ese presupuesto, o dejarlo sin límite. **No sube el gasto diario**: cada campaña sigue con su presupuesto de siempre; solo deja que la cuenta vuelva a gastar lo planeado.
 - **Las demás cuentas, al ritmo de gasto de los últimos 30 días:**
   - Kingstar: le queda para ~10 días (hasta ~12 dic).
