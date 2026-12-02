@@ -1,0 +1,17 @@
+Revisa, SIN CAMBIAR NADA, cómo paga la cuenta de Gamesail en Google Ads y si se puede pasar a Prepago (pagos manuales con saldo).
+
+Cuenta de Google: usa SOLO gamesailmx@gmail.com. Si se abre otra cuenta de Google o aparece otro correo ya escrito, detente y avísame.
+
+1. Abre https://ads.google.com con gamesailmx@gmail.com y entra a la cuenta 118-347-6484 («Gamesail nueva»). Antes de seguir, revisa que arriba diga ese número. NO uses la 645-094-0317.
+2. Ve a Facturación → Resumen y anota:
+   - la forma de pago o modalidad de pago (Pagos automáticos, Prepago/Pagos manuales o Facturación mensual);
+   - el saldo, el umbral de pago o lo que deba, si aparece;
+   - la fecha y el monto del último cargo o pago.
+3. Ve a Facturación → Configuración y anota:
+   - el nombre del perfil de pagos;
+   - la «Configuración de pagos» o «Modalidad de pago» actual;
+   - si junto a la modalidad hay un botón o enlace para cambiarla, y a qué opciones permite cambiar.
+4. Si existe la opción de cambiar a Prepago o Pagos manuales, ábrela SOLO para leer qué pide (depósito mínimo, si los anuncios se detienen mientras tanto, plazos) y CANCELA. No confirmes, no aceptes y no agregues fondos.
+5. Mándame todo en una lista corta, con capturas de Resumen y de Configuración.
+
+No cambies la forma de pago, no agregues fondos ni tarjetas, no aceptes condiciones y no toques campañas ni nada más. Si Google pide verificar identidad, una passkey o un código, detente y avísame; no intentes saltarlo.
