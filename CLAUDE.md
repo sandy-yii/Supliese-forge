@@ -19,6 +19,7 @@ Toda estrategia, script o cambio se diseña para que **ningún lead se frene**. 
 
 ## Cortes de leads: siempre cruzar las tres fuentes
 - Todo corte o conteo de leads cruza **siempre** las tres fuentes: **Google Ads** (conector TrueClicks), **Resend** (avisos con nombre y teléfono, solo lectura) y la **hoja de vendedores** (captura que manda Sandy).
+- También en las respuestas rápidas («¿cómo van los leads hoy?»): siempre una tabla por marca con las tres columnas, Google, Resend y hoja. Si la hoja no ha llegado, la columna dice «falta» y se pide.
 - La hoja es la que ve los WhatsApp directos: en las páginas, WhatsApp se abre primero y dejar datos es opcional, así que Resend no ve a la mayoría.
 - Si falta una fuente, el corte lo dice claro («falta la hoja de vendedores») y se pide; nunca se da un total como completo sin las tres.
 - En los archivos del repositorio, la hoja se resume sin nombres ni teléfonos (marca, canal, campaña probable y calificación).
