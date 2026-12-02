@@ -1,0 +1,16 @@
+Cambia la cuenta de Gamesail de Pospago (pagos automáticos) a Prepago (pagos manuales). Detente antes de confirmar y pídeme el OK.
+
+Cuenta de Google: usa SOLO gamesailmx@gmail.com. Si se abre otra cuenta de Google o aparece otro correo ya escrito, detente y avísame.
+
+1. Abre https://ads.google.com con gamesailmx@gmail.com y entra a la cuenta 118-347-6484 («Gamesail nueva»). Antes de seguir, revisa que arriba diga ese número. NO uses la 645-094-0317.
+2. Ve a Facturación → Resumen y anota el saldo o crédito a favor que muestre ahora, y el gasto de diciembre.
+3. Ve a Facturación → Configuración → Modalidad de pago → «Cambiar a prepago».
+4. NO confirmes todavía. Mándame una captura del diálogo y espera a que te diga «sí, cambia».
+   - Si el diálogo pide agregar fondos o una tarjeta para poder cambiar, no lo hagas: cancela y avísame qué pide.
+5. Cuando te diga «sí, cambia», confírmalo. Luego ve a Facturación → Resumen y mándame una captura que muestre:
+   - la modalidad nueva (Prepago o Pagos manuales);
+   - los fondos disponibles, y si el crédito a favor del paso 2 aparece ahí;
+   - si dice que las campañas se están publicando o que están detenidas.
+6. Si después del cambio los fondos disponibles salen en 0 o Google dice que las campañas se detuvieron, avísame de inmediato.
+
+No agregues fondos, no agregues ni quites tarjetas, no cambies el perfil de pagos y no toques campañas ni nada más. Si Google pide verificar identidad, una passkey o un código, detente y avísame; no intentes saltarlo.
