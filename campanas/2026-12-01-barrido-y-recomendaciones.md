@@ -53,3 +53,7 @@ Datos: últimos 7 días (24–30 nov), Google Ads vía TrueClicks.
 | Mié 2 | presupuesto: Mangles → Por capacidad | presupuesto: Equipo → Autoservicio y Marcas | 20 a 45 kg (si hay OK de excepción) | — | — |
 | Jue 3 | paso 3 de palabras (pausas sin contactos) | paso 3 | paso 3 (fuera de «Alta capacidad») | paso 3 | paso 3 |
 | Vie 4 | medir | medir | medir | medir | medir |
+
+## Hecho
+
+- **2 dic:** se movió el presupuesto en Gamesail («Mangles» $52 → $41.60, «Por capacidad» $117 → $127.40) y en Quick Laundry («Equipo» $244.60 → $226.12, «Autoservicio» $50.40 → $60.48, «Search Marcas» $42 → $50.40). Verificado en las cuentas. Kingstar sigue pendiente de la excepción.
