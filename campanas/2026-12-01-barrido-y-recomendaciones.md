@@ -75,3 +75,9 @@ Datos: últimos 7 días (24–30 nov), Google Ads vía TrueClicks.
 - **Gamesail (revisado con la extensión, solo lectura):** Pospago con pagos automáticos a tarjeta y umbral de cobro. Aun así le depositan por adelantado: el 3 nov hubo un pago manual que cubrió noviembre, y queda un crédito a favor para unos 3 o 4 días. Cuando el crédito se acaba, Google cobra a la tarjeta y la cuenta no se detiene. Se puede «Cambiar a prepago» (inmediato y reversible), pero entonces se detendría al acabarse el saldo. Recomendación: dejarla así.
 - **2 dic, con OK de Sandy:** Gamesail pasó a **Prepago** con la extensión. El crédito a favor pasó completo como fondos y la cuenta siguió publicando (verificado con TrueClicks). Al ritmo actual, el saldo alcanza hasta ~sábado 5 dic. Deshacer: Facturación → Configuración → volver a pagos automáticos.
 - **Recordatorio:** script `campanas/salida/recordatorio-deposito-y-saldo-bajo.js`, diario en las 5 cuentas. Correo el día 25 de cada mes, y urgente si quedan 5 días de saldo o menos.
+
+## 2 dic: Girbau gasta casi todo antes de las 8 a.m.
+- «Max Rendimiento - Girbau» se acaba su presupuesto entre las 12 y las 8 a.m. todos los días (25 nov al 2 dic). Desde las 8 a.m., Girbau casi solo sale con «Marca».
+  - El 2 dic, hasta las 2 p.m.: 29 de 34 clics fueron antes de las 8 a.m.
+- **Propuesta (no aplicada, pendiente de OK):** poner horario a «Max Rendimiento» de 7 a.m. a 10 p.m., con el mismo presupuesto, para que gaste en horas de trabajo. No se pausa nada. Deshacer: quitar el horario.
+  - Riesgo: sus 2 contactos de Google en 7 días fueron a las 3 y 4 a.m. Hay que cruzarlos con la hoja antes de decidir.
