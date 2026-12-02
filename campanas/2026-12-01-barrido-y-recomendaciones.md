@@ -62,12 +62,12 @@ Datos: últimos 7 días (24–30 nov), Google Ads vía TrueClicks.
 
 ## ⚠️ 2 dic: Quick Laundry sin anuncios desde el 1 dic a las 4 p.m.
 
-- **Causa:** el **presupuesto de la cuenta** (Facturación → Presupuestos de la cuenta) llegó a su límite de gasto. Lo gastado ya iguala el límite. No es una campaña ni un script: Google detiene toda la cuenta.
-  - Ese presupuesto no es mensual: es una **bolsa total** que empezó el 26 may 2024, sin fecha de fin, y suma todo lo gastado desde entonces. Se acabó la bolsa.
-  - Pertenece al perfil de pagos de Supliese (facturación mensual). No hay ninguna solicitud de aumento pendiente.
-- **Arreglo:** quien maneja la facturación de Supliese tiene que **subir el límite** de ese presupuesto, o dejarlo sin límite. **No sube el gasto diario**: cada campaña sigue con su presupuesto de siempre; solo deja que la cuenta vuelva a gastar lo planeado.
-- **Las demás cuentas, al ritmo de gasto de los últimos 30 días:**
-  - Kingstar: le queda para ~10 días (hasta ~12 dic).
-  - Girbau: ~17 días (hasta ~19 dic).
-  - Laundry Solutions: ~33 días (hasta inicios de enero).
-  - Gamesail: su presupuesto de cuenta no tiene límite.
+- **Causa: se acabó el saldo de prepago.** Las 4 cuentas (Quick Laundry, Kingstar, Girbau y Laundry Solutions) están en **Prepago**, lo confirmó la extensión en Facturación. La última recarga de Quick Laundry fue el 30 oct y alcanzó hasta el 1 dic.
+  - Corrección: primero se leyó como un «presupuesto de la cuenta» con límite. Lo que la API mostraba como límite es la suma de las recargas, y lo «gastado» es lo consumido. En Prepago no existe un límite que se pueda quitar.
+- **Arreglo:** «Añadir fondos» en Facturación. Es un pago: lo hace Supliese, no la extensión ni un script.
+- **Saldo de las demás el 2 dic, al ritmo de gasto de los últimos 30 días:**
+  - Kingstar: ~11 días (hasta ~13 dic).
+  - Girbau: ~16 días (hasta ~18 dic).
+  - Laundry Solutions: ~58 días (hasta fines de enero).
+  - Gamesail: aparece sin límite, no depende de un saldo.
+- **Para que no se repita:** pasar las 4 a pagos automáticos con tarjeta (Google cobra después de gastar y no se detiene mientras la tarjeta pase), o recargar con recordatorio antes de que se acabe. Se puede agregar un aviso por correo de saldo bajo.
