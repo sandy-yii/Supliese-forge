@@ -42,8 +42,20 @@ Leído con TrueClicks: recursos activos (cuenta, campaña y grupo) y auditoría 
 - Pierde **73% de sus impresiones por presupuesto** en 2 campañas. Es la marca más barata y sí trae (formulario de refacciones de hoy).
   - Mejora: mover presupuesto dentro de la marca, mismo total.
 
-## Recursos nuevos para todas (agregar, sin quitar nada)
-1. **Precios:** «Lavadora industrial 20 kg desde $…». Atraen negocios y filtran uso doméstico. Hacen falta los precios del cliente.
-2. **Más fragmentos:** «Tipos», «Marcas» y «Servicios». Hoy cada cuenta tiene 1.
-3. **Promoción**, solo si hay oferta real (por ejemplo, meses sin intereses).
-4. **Formulario dentro del anuncio:** prueba solo en Gamesail, con Rodolfo, para que los datos lleguen al tablero.
+## Decisiones de Sandy (2 dic)
+- **Precios: no** (indicación de los dueños). **Promociones: no hay.**
+- **Fragmentos: sí.** Script `campanas/salida/fragmentos-estructurados-3-dic.js`: 2 por marca, con textos ya aprobados en cada cuenta.
+- **Formulario dentro del anuncio:** primero Rodolfo; ver `reportes/mensajes/2026-12-02-para-rodolfo-formularios-en-anuncios.md`.
+
+## Cómo se aplica sin frenar leads
+Un cambio por cuenta al día. Todo se agrega sin quitar nada, con Vista previa y deshacer.
+
+| Día | Gamesail | Kingstar | Quick Laundry | Girbau | Laundry Solutions |
+|---|---|---|---|---|---|
+| Jue 3 | fragmentos | fragmentos | depósito; fragmentos | **horario** de «Max Rendimiento» | fragmentos |
+| Vie 4 | — | anuncio nuevo «alta capacidad», al lado del actual | imágenes, si ya sale | fragmentos y vínculos nuevos | presupuesto entre sus campañas, mismo total |
+| Lun 7 | logo y nombre | revisar el motivo del logo rechazado (solo lectura) | — | medir el horario | — |
+| Mar 8 | — | negativas 20/25 kg, si Jorge dice que sí | — | excluir apps de juegos | — |
+
+- Formulario en anuncio (Gamesail): cuando Rodolfo tenga el webhook.
+- La experiencia de las páginas de Kingstar y Gamesail es trabajo de Rodolfo; no se toca la cuenta.
