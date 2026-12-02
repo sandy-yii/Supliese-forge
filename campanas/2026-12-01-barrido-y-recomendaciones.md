@@ -71,3 +71,4 @@ Datos: últimos 7 días (24–30 nov), Google Ads vía TrueClicks.
   - Laundry Solutions: ~58 días (hasta fines de enero).
   - Gamesail: aparece sin límite, no depende de un saldo.
 - **Para que no se repita:** pasar las 4 a pagos automáticos con tarjeta (Google cobra después de gastar y no se detiene mientras la tarjeta pase), o recargar con recordatorio antes de que se acabe. Se puede agregar un aviso por correo de saldo bajo.
+- **Depósitos mensuales (leídos de la historia del saldo):** se recarga a fin de mes, las 4 cuentas el mismo día (30 sep, 30 oct). **El de fin de noviembre no ha entrado en ninguna.** A Quick Laundry le entran normalmente 12,000 netos al mes (13,920 con IVA) y gasta de 11,000 a 13,000. El 30 oct le entraron solo ~9,700 netos, y en noviembre gastó ~11,600: por eso se acabó el 1 dic.
