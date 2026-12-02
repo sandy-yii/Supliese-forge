@@ -57,3 +57,4 @@ Datos: últimos 7 días (24–30 nov), Google Ads vía TrueClicks.
 ## Hecho
 
 - **2 dic:** se movió el presupuesto en Gamesail («Mangles» $52 → $41.60, «Por capacidad» $117 → $127.40) y en Quick Laundry («Equipo» $244.60 → $226.12, «Autoservicio» $50.40 → $60.48, «Search Marcas» $42 → $50.40). Verificado en las cuentas. Kingstar sigue pendiente de la excepción.
+- **2 dic:** Girbau, «Marca Girbau» con tope de $25 → $15. Verificado en la cuenta.
