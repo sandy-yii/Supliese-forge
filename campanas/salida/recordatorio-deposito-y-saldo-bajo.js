@@ -67,7 +67,7 @@ function main() {
   }
   lineas.push('Gasto de los ultimos 30 dias: ' + pesos(g30) + ' sin IVA (' + pesos(g30 * IVA) + ' con IVA). Sirve de referencia para el deposito del mes.');
   lineas.push('');
-  lineas.push('Donde se paga: Google Ads > Facturacion > Añadir fondos.');
+  lineas.push('Donde se paga: Google Ads > Facturacion > A\u00f1adir fondos.');
   lineas.push('El saldo exacto esta en Facturacion > Resumen. Este correo solo lee la cuenta; no cambia ni paga nada.');
 
   var cuerpo = lineas.join('\n');
