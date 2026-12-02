@@ -1,0 +1,22 @@
+Sube el límite del «Presupuesto de la cuenta» en UNA cuenta de Google Ads. Detente antes de guardar y pídeme confirmación.
+
+DATOS (cambia solo estas dos líneas para cada cuenta):
+- CUENTA: 256-397-2201 (Quick Laundry, en Google Ads se llama «Supliese Gomez»)
+- NUEVO LÍMITE TOTAL: $428,500 MXN
+
+Cuenta de Google: usa SOLO gamesailmx@gmail.com. Si se abre otra cuenta de Google o aparece otro correo ya escrito, detente y avísame.
+
+1. Abre https://ads.google.com con gamesailmx@gmail.com y entra a la CUENTA de arriba. Antes de seguir, revisa que arriba diga ese número.
+2. Ve a Facturación → Presupuestos de la cuenta (en inglés, Billing → Account budgets).
+   - Si no aparece «Facturación» o dice que no tienes permiso, detente y avísame. No pidas acceso ni llenes formularios.
+3. Abre el presupuesto que está ACTIVO, el que empezó el 26 may 2024 o el más reciente. No toques los que ya terminaron. Anota y mándame:
+   - fecha de inicio y fecha de fin (debería decir «Sin fecha de finalización»);
+   - límite de gasto actual;
+   - cuánto lleva gastado (o «costo») y cuánto le queda.
+4. Dale a Editar (el lápiz). Cambia SOLO el «Límite de gasto» al NUEVO LÍMITE TOTAL de arriba.
+   - No cambies la fecha de inicio ni la de fin, el nombre, el número de orden de compra, ni nada más.
+   - Si Google pide crear un presupuesto nuevo en lugar de editar, NO lo crees: detente y avísame qué opciones muestra.
+5. NO le des a Guardar todavía. Mándame una captura de la pantalla con el cambio escrito y espera a que te diga «sí, guarda».
+6. Cuando te diga «sí, guarda», dale a Guardar o Enviar. Mándame una captura de cómo quedó, con el límite nuevo y su estado: «Aprobado», «Activo» o «Pendiente».
+
+No modifiques, pauses ni actives campañas, anuncios, métodos de pago, datos fiscales ni ninguna otra cosa. No cambies el método de pago. Si Google pide verificar identidad, una passkey o un código, detente y avísame; no intentes saltarlo.
