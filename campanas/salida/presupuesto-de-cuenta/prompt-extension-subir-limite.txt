@@ -1,8 +1,8 @@
 Sube el límite del «Presupuesto de la cuenta» en UNA cuenta de Google Ads. Detente antes de guardar y pídeme confirmación.
 
-DATOS (cambia solo estas dos líneas para cada cuenta):
+DATOS (cambia solo la línea de CUENTA para cada cuenta; una cuenta a la vez):
 - CUENTA: 256-397-2201 (Quick Laundry, en Google Ads se llama «Supliese Gomez»)
-- NUEVO LÍMITE TOTAL: $428,500 MXN
+- LÍMITE NUEVO: «Sin límite» (igual que Gamesail). Si Google no da esa opción, escribe $428,500 MXN.
 
 Cuenta de Google: usa SOLO gamesailmx@gmail.com. Si se abre otra cuenta de Google o aparece otro correo ya escrito, detente y avísame.
 
@@ -13,7 +13,9 @@ Cuenta de Google: usa SOLO gamesailmx@gmail.com. Si se abre otra cuenta de Googl
    - fecha de inicio y fecha de fin (debería decir «Sin fecha de finalización»);
    - límite de gasto actual;
    - cuánto lleva gastado (o «costo») y cuánto le queda.
-4. Dale a Editar (el lápiz). Cambia SOLO el «Límite de gasto» al NUEVO LÍMITE TOTAL de arriba.
+4. Dale a Editar (el lápiz). Cambia SOLO el «Límite de gasto»:
+   - si hay una opción «Sin límite», «Ilimitado» o «Ninguno», elígela;
+   - si no la hay, escribe $428,500 MXN y avísame que no había «Sin límite».
    - No cambies la fecha de inicio ni la de fin, el nombre, el número de orden de compra, ni nada más.
    - Si Google pide crear un presupuesto nuevo en lugar de editar, NO lo crees: detente y avísame qué opciones muestra.
 5. NO le des a Guardar todavía. Mándame una captura de la pantalla con el cambio escrito y espera a que te diga «sí, guarda».

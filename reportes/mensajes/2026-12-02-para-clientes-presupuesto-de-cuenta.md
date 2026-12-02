@@ -18,16 +18,16 @@ Hay que subir ese límite en Facturación → Presupuestos de la cuenta. En cuan
 
 *Subirlo no aumenta el gasto:* cada campaña sigue con su mismo presupuesto diario y la factura del mes queda igual. Solo se renueva la autorización.
 
-Les propongo dejarlo para unos 6 meses al ritmo actual. Lo podemos hacer nosotros si nos dan el visto bueno de la cantidad, o la persona que lleva la facturación.
+Les propongo dejarlo *sin límite*, igual que Gamesail desde octubre, para que no se vuelva a detener. El gasto lo siguen controlando los presupuestos diarios de cada campaña, y tenemos un aviso por correo si alguien mueve algo. Lo podemos hacer nosotros con su visto bueno, o la persona que lleva la facturación.
 
 *3. Las otras marcas van por el mismo camino*
 Al ritmo de inversión actual, su autorización alcanza aproximadamente:
 • Kingstar: hasta el 12 de diciembre
 • Girbau: hasta el 19 de diciembre
 • Laundry Solutions: hasta inicios de enero
-• Gamesail: no tiene límite, no se detiene
+• Gamesail: ya está sin límite, no se detiene
 
-Recomendamos actualizar las cuatro de una vez para que ninguna se detenga a media temporada.
+Recomendamos dejar las cuatro sin límite de una vez, igual que Gamesail, para que ninguna se detenga a media temporada.
 
 *4. Ajustes de esta semana (sin gastar más)*
 El dinero se movió hacia lo que más contactos trae, con el mismo presupuesto total:
