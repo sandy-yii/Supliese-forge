@@ -81,3 +81,5 @@ Datos: últimos 7 días (24–30 nov), Google Ads vía TrueClicks.
   - El 2 dic, hasta las 2 p.m.: 29 de 34 clics fueron antes de las 8 a.m.
 - **Propuesta (no aplicada, pendiente de OK):** poner horario a «Max Rendimiento» de 7 a.m. a 10 p.m., con el mismo presupuesto, para que gaste en horas de trabajo. No se pausa nada. Deshacer: quitar el horario.
   - Riesgo: sus 2 contactos de Google en 7 días fueron a las 3 y 4 a.m. Hay que cruzarlos con la hoja antes de decidir.
+- **Vista previa del horario (2 dic, 2:55 p.m.):** se puede. Confirma que el **83%** del gasto de 7 días de «Max Rendimiento» fue entre las 12 y las 8 a.m. (presupuesto $117 al día). Ejecutar el jueves 3, no el 2.
+- **Ojo con el seguro de «un cambio al día»:** el historial de cambios de Google no muestra el cambio del tope de «Marca Girbau» de hoy (el tope sí quedó en $15), así que el seguro no lo detectó. No confiar solo en ese seguro: revisar a mano que la cuenta no haya tenido otro cambio ese día.
