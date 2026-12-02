@@ -59,3 +59,13 @@ Datos: últimos 7 días (24–30 nov), Google Ads vía TrueClicks.
 - **2 dic:** se movió el presupuesto en Gamesail («Mangles» $52 → $41.60, «Por capacidad» $117 → $127.40) y en Quick Laundry («Equipo» $244.60 → $226.12, «Autoservicio» $50.40 → $60.48, «Search Marcas» $42 → $50.40). Verificado en las cuentas. Kingstar sigue pendiente de la excepción.
 - **2 dic:** Girbau, «Marca Girbau» con tope de $25 → $15. Verificado en la cuenta.
 - **2 dic:** Kingstar, «Túnel de lavado» $70 → $56 y «20 a 45 kg» $6 → $20 (excepción aprobada). Verificado; «Alta capacidad» sigue con su cartera con tope y $280.
+
+## ⚠️ 2 dic: Quick Laundry sin anuncios desde el 1 dic a las 4 p.m.
+
+- **Causa:** el **presupuesto de la cuenta** (Facturación → Presupuestos de la cuenta) llegó a su límite de gasto. Lo gastado ya iguala el límite. No es una campaña ni un script: Google detiene toda la cuenta.
+- **Arreglo:** quien maneja la facturación de Supliese tiene que **subir el límite** de ese presupuesto, o dejarlo sin límite. **No sube el gasto diario**: cada campaña sigue con su presupuesto de siempre; solo deja que la cuenta vuelva a gastar lo planeado.
+- **Las demás cuentas, al ritmo de gasto de los últimos 30 días:**
+  - Kingstar: le queda para ~10 días (hasta ~12 dic).
+  - Girbau: ~17 días (hasta ~19 dic).
+  - Laundry Solutions: ~33 días (hasta inicios de enero).
+  - Gamesail: su presupuesto de cuenta no tiene límite.
