@@ -4,6 +4,7 @@
 //   Solo AGREGA. No quita ni cambia nada de lo que ya sale. Google los revisa antes de mostrarlos.
 //   Los textos salen de anuncios, vinculos y textos destacados que ya estan aprobados en cada cuenta.
 //   Sin precios ni promociones (indicacion de los duenos).
+//   3 dic: Girbau sin "servicio tecnico" (Google lo rechazo en Laundry Solutions por la politica de asistencia tecnica).
 // SEGUROS: si un fragmento igual ya existe, no lo repite. No toca campanas, pujas, presupuestos ni anuncios.
 // DESHACER: cambia DESHACER a true y Ejecutar: quita SOLO los fragmentos que agrego este script.
 
@@ -20,7 +21,7 @@ var MARCAS = {
     { h: 'Servicios', v: ['Asesor\u00eda para tu negocio', 'Cotizaci\u00f3n sin costo', 'Cobertura nacional'] } ] },
   '860-582-6837': { marca: 'Girbau', fragmentos: [
     { h: 'Tipos', v: ['Lavadoras industriales', 'Secadoras industriales', 'Mangles planchadores', 'Barrera sanitaria'] },
-    { h: 'Servicios', v: ['Servicio t\u00e9cnico', 'Asesor\u00eda para elegir', 'Cotizaci\u00f3n con asesor'] } ] },
+    { h: 'Servicios', v: ['Asesor\u00eda para elegir', 'Cotizaci\u00f3n con asesor', 'Atenci\u00f3n por WhatsApp'] } ] },
   '265-909-2662': { marca: 'Laundry Solutions', fragmentos: [
     { h: 'Tipos', v: ['Lavadoras industriales', 'Secadoras industriales', 'Equipo de lavander\u00eda'] },
     { h: 'Servicios', v: ['Mantenimiento correctivo', 'P\u00f3lizas de mantenimiento', 'Diagn\u00f3stico de equipo', 'Servicio t\u00e9cnico'] } ] }
