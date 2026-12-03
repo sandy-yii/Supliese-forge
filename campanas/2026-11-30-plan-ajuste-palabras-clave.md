@@ -46,7 +46,7 @@ Base: `campanas/2026-11-27-retroalimentacion-palabras-clave.md` y el Excel `repo
 - Que las nuevas estén aprobadas y con impresiones, y qué búsquedas reales trajeron.
 - Gamesail: el tope de Hoteles (script ya hecho).
 
-## Paso 3 · Jueves 3 dic: pausar las que no traen nada (las 5 cuentas, un script)
+## Paso 3 · Viernes 4 dic (antes jueves 3): pausar las que no traen nada (las 5 cuentas, un script)
 
 | Marca | Palabras a pausar | Notas |
 |---|---|---|
@@ -54,7 +54,7 @@ Base: `campanas/2026-11-27-retroalimentacion-palabras-clave.md` y el Excel `repo
 | Gamesail | 20 | competidores sin contactos (Domus, Unimac, Servex, Atlika, Primus) y, **ojo**, «secadoras industriales»: 113 clics, $786 y 0 contactos en 30 días; es la que más mueve «Secadoras» |
 | Kingstar | 22 | medidas que no vende (80 y 150 kg; secadoras 130 y 200 kg, etc.) |
 | Laundry Solutions | 14 | todas con 0 o 1 clic |
-| Girbau | 6 | 12 y 14 kg (Girbau no vende esas medidas) |
+| Girbau | ~~6~~ **0** | **3 dic: Sandy confirma que Girbau SÍ vende 12 y 14 kg. No se pausan, y los anuncios que dicen «12 y 14 kg» se quedan.** |
 
 - **Actualización 1 dic (Kingstar):** las palabras de «Alta capacidad 60 kg o más» **no se pausan esta semana**, para no alargar el aprendizaje de la campaña después del tope por clic. Van la semana siguiente.
 - **Actualización 1 dic:** «secadoras industriales» (Gamesail) **sale de la lista**: el lunes 30 llegó por Resend un lead de lavandería industrial desde la página de Secadoras.
