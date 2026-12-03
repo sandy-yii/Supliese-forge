@@ -59,3 +59,8 @@ Un cambio por cuenta al día. Todo se agrega sin quitar nada, con Vista previa y
 
 - Formulario en anuncio (Gamesail): cuando Rodolfo tenga el webhook.
 - La experiencia de las páginas de Kingstar y Gamesail es trabajo de Rodolfo; no se toca la cuenta.
+
+## Ajuste del 3 dic
+- **Hoy:** horario de Girbau, y fragmentos en Gamesail, Kingstar, Quick Laundry y Laundry Solutions.
+- **Anuncio nuevo de Kingstar «alta capacidad»: hasta el 8–11 dic.** «Alta capacidad» tiene el tope de $50 desde el 1 dic y no se toca en 7 a 10 días.
+- **Presupuesto de Laundry Solutions: no se hace.** Solo tiene 2 campañas que gastan: «Servicio técnico industrial» ($75, 12 contactos en 30 días) y «Reparación y mantenimiento» ($55, 10 contactos). Las dos traen y las dos pierden por presupuesto, así que quitarle a una frenaría leads. Las otras 4 tienen $1 al día. El 73% de TrueClicks venía de esas campañas chicas. Solo crecería con más presupuesto, que no está aprobado.
