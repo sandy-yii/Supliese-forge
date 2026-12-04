@@ -73,3 +73,8 @@ Un cambio por cuenta al día. Todo se agrega sin quitar nada, con Vista previa y
 - El paso 3 de palabras se mueve al lun 7: casi todas tienen 0 impresiones y no cambian los leads, y hoy Gamesail ya tiene su cambio del día.
 - **4 dic, ejecutado y verificado con TrueClicks.** Gamesail: Hoteles $78 → $62.40 y Para ropa $194 → $209.60. Kingstar: Mangles $50 → $40 y Hotelera $96 → $106. Todas activas, el total sin cambio y «Alta capacidad» sin tocar ($280). Medir el mié 9.
 - **4 dic:** fragmentos de Girbau agregados (Tipos y Servicios, sin «servicio técnico»), en revisión. El fragmento industrial de Laundry Solutions ya está **aprobado**. Las 5 cuentas tienen sus fragmentos nuevos.
+
+## 4 dic, tarde: por qué no suben los leads y qué sigue
+- Los contactos de Google por día (las 5 marcas) se mantienen en unos 10–12. La semana pasada eran ~12, y el martes y el miércoles se perdió Quick Laundry. Los botones de WhatsApp de las páginas apuntan bien (wa.me con el número de cada marca) y Google sigue registrando toques todos los días.
+- Con el mismo dinero, las palancas son: (1) mover dinero a lo que trae barato (hecho el 2 y el 4 dic); (2) que la página convierta más (aviso de cookies, «Cotiza el precio»: Rodolfo); (3) quitar gasto basura (Girbau: apps de juegos); (4) tope por clic en Quick Laundry «Equipo».
+- Script `campanas/salida/girbau-excluir-apps-de-juegos.js`: se adelanta al vie 4, para que el fin de semana no se pierda el presupuesto de 7 a 9 a.m.
