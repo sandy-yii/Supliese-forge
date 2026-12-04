@@ -72,3 +72,4 @@ Un cambio por cuenta al día. Todo se agrega sin quitar nada, con Vista previa y
 - Script `campanas/salida/mover-presupuesto-4-dic.js`: -20% en Hoteles (Gamesail) y en Mangles (Kingstar), hacia Para ropa y Hotelera. Mismo total.
 - El paso 3 de palabras se mueve al lun 7: casi todas tienen 0 impresiones y no cambian los leads, y hoy Gamesail ya tiene su cambio del día.
 - **4 dic, ejecutado y verificado con TrueClicks.** Gamesail: Hoteles $78 → $62.40 y Para ropa $194 → $209.60. Kingstar: Mangles $50 → $40 y Hotelera $96 → $106. Todas activas, el total sin cambio y «Alta capacidad» sin tocar ($280). Medir el mié 9.
+- **4 dic:** fragmentos de Girbau agregados (Tipos y Servicios, sin «servicio técnico»), en revisión. El fragmento industrial de Laundry Solutions ya está **aprobado**. Las 5 cuentas tienen sus fragmentos nuevos.
