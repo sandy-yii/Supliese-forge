@@ -87,3 +87,5 @@ Datos: últimos 7 días (24–30 nov), Google Ads vía TrueClicks.
 - **3 dic, mañana:** entró depósito en Quick Laundry: el saldo subió unos 10,345 netos (12,000 con IVA), para ~27 días. Gamesail todavía sin depósito (~1,400; alcanza hasta el sábado).
 - **Clics, 19–25 nov contra 26 nov–2 dic:** Gamesail bajó de ~146 a ~101 al día porque el 23 nov se apagó Display («targetContentNetwork»); sus clics de búsqueda siguen iguales (~100 al día). Kingstar bajó a ~16–20 desde el tope de «Alta capacidad» (1 dic): menos clics caros.
 - **3 dic, 12:35 p.m.:** se ejecutó el horario de «Max Rendimiento - Girbau», de 7:00 a 22:00 los 7 días. Verificado con TrueClicks: 7 reglas activas, presupuesto $108, estrategia sin cambio y campaña activa. Medir el lun 7 contra el promedio de Girbau.
+- **4 dic, mañana:** entró el depósito de Gamesail: saldo de ~15,400 netos, para ~27 días. Las 5 cuentas ya tienen saldo.
+- **Girbau, primer día completo con horario:** 0 clics entre las 12 y las 7 a.m. (antes había ~45). Pero de 7 a 9 a.m. hizo 34 clics: revisar al cierre que no se acabe el presupuesto en la mañana.
