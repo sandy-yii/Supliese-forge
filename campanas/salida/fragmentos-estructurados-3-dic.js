@@ -24,7 +24,7 @@ var MARCAS = {
     { h: 'Servicios', v: ['Asesor\u00eda para elegir', 'Cotizaci\u00f3n con asesor', 'Atenci\u00f3n por WhatsApp'] } ] },
   '265-909-2662': { marca: 'Laundry Solutions', fragmentos: [
     { h: 'Tipos', v: ['Lavadoras industriales', 'Secadoras industriales', 'Equipo de lavander\u00eda'] },
-    { h: 'Servicios', v: ['Mantenimiento correctivo', 'P\u00f3lizas de mantenimiento', 'Diagn\u00f3stico de equipo', 'Servicio t\u00e9cnico'] } ] }
+    { h: 'Servicios', v: ['Mantenimiento industrial', 'P\u00f3lizas para lavander\u00edas', 'Refacciones industriales'] } ] }
 };
 
 function leer(q) { var out = []; var it = AdsApp.search(q); while (it.hasNext()) out.push(it.next()); return out; }
