@@ -163,3 +163,15 @@ Script: `campanas/salida/quick-laundry-tope-por-clic-equipo.js`. Cartera «Maxim
 - Medir del 8 al 14 dic contra el promedio de la marca.
 - **6 dic, ~8:30 p.m.: tope aplicado y verificado con TrueClicks.** Existe la cartera «AB · Equipo con tope por clic» (Maximizar conversiones, tope $16, 1 campaña). «Equipo para lavandería» la usa, sigue activa y elegible, y conserva su presupuesto de $226.12. El historial de cambios de Google todavía no lo muestra.
 - Kingstar: el anuncio nuevo todavía no existe en el grupo; va el martes 8.
+
+## 7 dic: cambios de Rodolfo en las páginas (antes de las 9 a.m.)
+- **supliese.com, solo la portada:**
+  - el título grande ahora dice «Smart Plus, LG y Maytag»;
+  - la animación es más corta;
+  - los equipos LG quedan más arriba.
+- **Cómo cruza con el tope:** la portada recibe sobre todo «Search Marcas» (141 clics en 2 semanas) y «Emprendimiento» (47). «Equipo para lavandería», donde va el tope de $16 desde el 6 dic en la noche, llega casi todo a /lavadoras-para-negocio (190). La medición del tope queda casi limpia; la de «Search Marcas» y «Emprendimiento» se mezcla con la portada nueva.
+- **Correo del vendedor en el cierre y el pie de las 5 páginas:** quien escriba por correo no sale en Google ni en la página; solo en la hoja.
+- **Girbau:** el botón de WhatsApp de la barra es más grande.
+- **Pendiente de Rodolfo:** medición avanzada, aviso de cookies de Girbau abajo y la respuesta al mensaje del 6 dic.
+- **Anuncios:** no poner «chat» ni «24/7», porque el chat de Sara sigue apagado.
+- Plan de la conexión GoHighLevel → Google Ads: `medicion/2026-12-07-plan-conexion-gohighlevel-google-ads.md`.
