@@ -142,3 +142,22 @@ Un cambio por cuenta al día. Todo se agrega sin quitar nada, con Vista previa y
    - Ya tiene tope de puja de $50 desde el 1 dic.
    - Siguiente: el anuncio nuevo de alta capacidad (8 dic), con `campanas/salida/kingstar-anuncio-alta-capacidad-8-dic.js`.
 3. **Desde el 4 dic, 2:57 p.m. (aviso de cookies corto):** Google deja de ver contactos que sí llegan. En el fin de semana, 7 contactos de Google contra 20 del anterior. Riesgo: que las pujas automáticas repartan peor. Remedio: la medición avanzada, ya autorizada.
+
+## Quick Laundry «Equipo para lavandería»: tope por clic (para el lun 7 dic)
+
+Script: `campanas/salida/quick-laundry-tope-por-clic-equipo.js`. Cartera «Maximizar conversiones» (el mismo tipo de puja) con tope de $16; no toca el presupuesto ($226.12).
+
+| Semana | Costo por clic | Clics | Contactos de Google |
+|---|---|---|---|
+| 26 oct | $7 | 205 | 9 |
+| 2 nov | $13 | 161 | 21 |
+| 9 nov | $16 | 129 | 15 |
+| 16 nov | $17 | 115 | 14 |
+| 23 nov | $17 | 114 | 6 |
+| 30 nov | $16 | 106 | 5 |
+
+- Pierde 90% de las búsquedas por presupuesto.
+- Clics más caros: «equipo para lavandería» $20, «lavadora semi industrial» $27.
+- Riesgo: «Aprendizaje» unos días.
+- Ojo: en Kingstar el tope de $50 no bajó el costo por clic, porque estaba muy arriba del promedio. Aquí el tope es igual al promedio actual.
+- Medir del 8 al 14 dic contra el promedio de la marca.
