@@ -79,3 +79,32 @@ Un cambio por cuenta al día. Todo se agrega sin quitar nada, con Vista previa y
 - Con el mismo dinero, las palancas son: (1) mover dinero a lo que trae barato (hecho el 2 y el 4 dic); (2) que la página convierta más (aviso de cookies, «Cotiza el precio»: Rodolfo); (3) quitar gasto basura (Girbau: apps de juegos); (4) tope por clic en Quick Laundry «Equipo».
 - Script `campanas/salida/girbau-excluir-apps-de-juegos.js`: se adelanta al vie 4, para que el fin de semana no se pierda el presupuesto de 7 a 9 a.m.
 - **4 dic, ejecutado y verificado con TrueClicks:** Girbau excluye a nivel cuenta las apps de Google Play Juegos (60008), Google Play Familia (60056) y App Store Juegos (60506). Las 5 campañas siguen activas, sin cambios de presupuesto. Revisar el sáb 5 y el lun 7 si «Max Rendimiento» reparte el gasto en el día.
+
+## 7 dic: revisión de la respuesta de Rodolfo (4 dic) y línea base
+
+**Verificado en vivo (celular 375×812, 7 dic):**
+- Aviso de cookies corto en los 5 dominios, con el texto nuevo. Mide 162 px (~20% de la pantalla). En Gamesail, Kingstar, Quick Laundry y Laundry Solutions va abajo y no tapa el botón principal. En Girbau va arriba, sobre la foto del equipo; el botón de WhatsApp queda libre.
+- Kingstar /lavadoras-alta-capacidad: botón «Cotiza el precio por WhatsApp», frase «lavadoras de alta capacidad» arriba y línea «El precio depende de la capacidad y del modelo; te lo damos por WhatsApp».
+- Gamesail /lavadoras-por-capacidad sigue con «…: precios» en el título y el encabezado. Rodolfo propone cambiarlo después de la prueba de Kingstar.
+
+**Respuesta a su pregunta (¿la baja de 7 a 3 fue por el cambio de dominio?): no.**
+- Los anuncios de Kingstar apuntan a clmmexico.com desde la semana del 2 nov. kingstar.com.mx solo tuvo 42 clics esa semana y ninguno después.
+- Calidad semanal de «lavadoras de alta capacidad»:
+
+| Semana | Calidad | Página | Anuncio | CTR esperado |
+|---|---|---|---|---|
+| 26 oct | 5 | debajo | arriba | promedio |
+| 9 nov | 7 | debajo | arriba | arriba |
+| 16 nov | 4 | debajo | promedio | promedio |
+| 23 nov | 3 | debajo | debajo | promedio |
+| 30 nov | 3 | debajo | debajo | promedio |
+
+- La página siempre estuvo «debajo del promedio». Lo que bajó fue la relevancia del anuncio. Eso respalda el anuncio nuevo de Kingstar «Lavadoras de alta capacidad» (agregar, no editar).
+- Google califica por separado la página y el anuncio, así que la prueba de la página (4 dic) y el anuncio nuevo se pueden medir cada uno en su parte.
+
+**Línea base 7 dic** para comparar el 18 dic: calidad 3, página debajo, anuncio debajo, CTR esperado promedio.
+
+**Pendiente de decisiones:**
+- D22: formulario de Gamesail; lo decide Rodolfo, que recomienda que sí.
+- D23: autorización escrita del cliente para el consentimiento avanzado y para regresar contactos a Google.
+- La asesora virtual se llama Sara; Esmeralda es la de recepción.
