@@ -1,4 +1,4 @@
-# Para Rodolfo · respuesta a tu mensaje del 4 dic (7 dic 2026)
+# Para Rodolfo · respuesta a tu mensaje del 4 dic (6 dic 2026)
 
 Hola, Rodo. Gracias, revisamos todo en vivo y está en orden. Van las respuestas.
 
@@ -17,9 +17,9 @@ En girbauoccidente.com, en celular, el aviso sale **arriba**, sobre la foto del 
 De acuerdo: esperamos a que termine la prueba de Kingstar (18 dic).
 
 ## 4. Tu pregunta sobre la baja de 7 a 3
-No fue el cambio de dominio. Los anuncios ya iban a clmmexico.com desde principios de noviembre. La página siempre estuvo «debajo del promedio»; lo que bajó fue la calificación del anuncio. Mañana agregamos un anuncio nuevo de alta capacidad. Google califica la página y el anuncio por separado, así que tu prueba se puede medir aparte.
+No fue el cambio de dominio. Los anuncios ya iban a clmmexico.com desde principios de noviembre. La página siempre estuvo «debajo del promedio»; lo que bajó fue la calificación del anuncio. Esta semana agregamos un anuncio nuevo de alta capacidad. Google califica la página y el anuncio por separado, así que tu prueba se puede medir aparte.
 
-Línea base del 7 dic: calidad 3, página debajo, anuncio debajo.
+Línea base del 6 dic: calidad 3, página debajo, anuncio debajo.
 
 ## 5. D22: formulario de Gamesail
 Cuando lo decidas, mándanos la dirección del webhook y la clave por privado.

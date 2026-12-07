@@ -1,15 +1,15 @@
 # Corte de leads · sábado 5 y domingo 6 dic 2026
 
 Fuentes:
-- **Google Ads:** días cerrados, leídos el lunes 7 con TrueClicks.
-- **Página:** avisos de los formularios y botones de WhatsApp (Resend, solo lectura).
-- **Hoja de vendedores: FALTA.** Llega el martes 8. Sin ella el total no está completo, porque los WhatsApp directos solo los ve la hoja.
+- **Google Ads:** sábado cerrado; domingo hasta las 8 p.m. Leído con TrueClicks.
+- **Página:** avisos de los formularios y botones de WhatsApp (Resend, solo lectura), hasta el domingo 8 p.m.
+- **Hoja de vendedores: FALTA.** Llega mañana, lunes 7. Sin ella el total no está completo, porque los WhatsApp directos solo los ve la hoja.
 
 Sin datos personales.
 
 ## Resumen
 
-| | Sábado 5 | Domingo 6 | Fin de semana |
+| | Sábado 5 | Domingo 6 (hasta las 8 p.m.) | Fin de semana |
 |---|---|---|---|
 | Avisos de la página (válidos) | 1 | 1 | **2** |
 | Contactos que registró Google | 3 | 4 | **7** |
@@ -48,7 +48,7 @@ No hubo registros no válidos el fin de semana.
 - **Riesgo:** si Google cree que hay menos contactos, reparte peor el dinero. Por eso la medición avanzada, ya autorizada por el cliente, es urgente.
 - Mientras tanto, **no se mueve nada con base en los contactos de Google de esta semana**. Se mide con la hoja y la página.
 
-## Revisión de las cuentas (lunes 7)
+## Revisión de las cuentas (domingo 6, 8 p.m.)
 
 - Nadie cambió nada desde el viernes 4; los únicos cambios son los scripts que ya conocemos.
 - Todas las campañas siguen activas, con los mismos presupuestos.
