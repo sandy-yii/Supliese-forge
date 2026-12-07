@@ -139,6 +139,6 @@ Un cambio por cuenta al día. Todo se agrega sin quitar nada, con Vista previa y
    - Sin saldo del 1 dic en la noche al 3 dic al mediodía.
    - «Equipo para lavandería» bajó de 15 contactos de Google por semana a 5. Cada clic cuesta ~$16 y la campaña aparece en solo ~10% de las búsquedas.
 2. **Kingstar, «Alta capacidad»: mismo dinero, un tercio de los clics.** Costo por clic por semana: $12, $10, $15, $21, $30. Estrategia: maximizar valor de conversión. La calidad bajó de 7 a 3 por el anuncio.
-   - Siguiente: el anuncio nuevo de alta capacidad (8 dic).
-   - Después, valorar un tope de costo por clic, nunca dos cosas a la vez.
+   - Ya tiene tope de puja de $50 desde el 1 dic.
+   - Siguiente: el anuncio nuevo de alta capacidad (8 dic), con `campanas/salida/kingstar-anuncio-alta-capacidad-8-dic.js`.
 3. **Desde el 4 dic, 2:57 p.m. (aviso de cookies corto):** Google deja de ver contactos que sí llegan. En el fin de semana, 7 contactos de Google contra 20 del anterior. Riesgo: que las pujas automáticas repartan peor. Remedio: la medición avanzada, ya autorizada.
