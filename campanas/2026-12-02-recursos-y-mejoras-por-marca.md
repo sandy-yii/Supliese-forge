@@ -108,3 +108,37 @@ Un cambio por cuenta al día. Todo se agrega sin quitar nada, con Vista previa y
 - D22: formulario de Gamesail; lo decide Rodolfo, que recomienda que sí.
 - D23: autorización escrita del cliente para el consentimiento avanzado y para regresar contactos a Google.
 - La asesora virtual se llama Sara; Esmeralda es la de recepción.
+
+## 6 dic (noche): por qué bajaron los leads, semana contra semana
+
+**Avisos válidos de la página por marca:**
+
+| Marca | 23 al 29 nov | 30 nov al 6 dic* |
+|---|---|---|
+| Gamesail | 11 | ~10 |
+| Quick Laundry | 7 | 0 |
+| Girbau | 3 | 1 |
+| Kingstar | 2 | 0 |
+| Laundry Solutions | 2 | 2 |
+| **Suma** | **~25** | **~13** |
+
+\* El domingo 6 cuenta hasta las 8 p.m.
+
+**Clics de búsqueda estables.** Lo que cayó a mediados de noviembre fue Display, que se quitó a propósito.
+
+| Marca | Búsqueda, semana del 2 nov | Semana del 30 nov | Contactos de Google en búsqueda (2 nov → 30 nov) |
+|---|---|---|---|
+| Kingstar | 144 clics | 146 | 11 → 8 |
+| Quick Laundry | 233 | 264 | 32 → 13 |
+| Laundry Solutions | 45 | 67 | 4 → 5 |
+
+**Causas encontradas:**
+
+1. **Quick Laundry**
+   - Grupo «Lavadoras para lavandería» pausado desde la app el 28 nov.
+   - Sin saldo del 1 dic en la noche al 3 dic al mediodía.
+   - «Equipo para lavandería» bajó de 15 contactos de Google por semana a 5. Cada clic cuesta ~$16 y la campaña aparece en solo ~10% de las búsquedas.
+2. **Kingstar, «Alta capacidad»: mismo dinero, un tercio de los clics.** Costo por clic por semana: $12, $10, $15, $21, $30. Estrategia: maximizar valor de conversión. La calidad bajó de 7 a 3 por el anuncio.
+   - Siguiente: el anuncio nuevo de alta capacidad (8 dic).
+   - Después, valorar un tope de costo por clic, nunca dos cosas a la vez.
+3. **Desde el 4 dic, 2:57 p.m. (aviso de cookies corto):** Google deja de ver contactos que sí llegan. En el fin de semana, 7 contactos de Google contra 20 del anterior. Riesgo: que las pujas automáticas repartan peor. Remedio: la medición avanzada, ya autorizada.
