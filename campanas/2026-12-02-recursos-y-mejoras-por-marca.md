@@ -161,3 +161,5 @@ Script: `campanas/salida/quick-laundry-tope-por-clic-equipo.js`. Cartera «Maxim
 - Riesgo: «Aprendizaje» unos días.
 - Ojo: en Kingstar el tope de $50 no bajó el costo por clic, porque estaba muy arriba del promedio. Aquí el tope es igual al promedio actual.
 - Medir del 8 al 14 dic contra el promedio de la marca.
+- **6 dic, ~8:30 p.m.: tope aplicado y verificado con TrueClicks.** Existe la cartera «AB · Equipo con tope por clic» (Maximizar conversiones, tope $16, 1 campaña). «Equipo para lavandería» la usa, sigue activa y elegible, y conserva su presupuesto de $226.12. El historial de cambios de Google todavía no lo muestra.
+- Kingstar: el anuncio nuevo todavía no existe en el grupo; va el martes 8.
