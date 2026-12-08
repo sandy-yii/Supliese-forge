@@ -77,7 +77,10 @@ Google califica la «experiencia en la página de destino» de las palabras que 
 | AB · Equipo para lavandería | supliese.com/lavadoras-para-negocio | **4** | Por debajo (desde oct) | 175 | **$15.74** |
 
 **Qué hacer:**
-- Gamesail: volver a poner precios en las páginas es lo que más subiría la calificación. Está decidido esperar al 18 dic; es decisión de Sandy y del cliente. En los anuncios no se ponen precios.
+- Gamesail: **nunca pondrá precios** (Sandy, 8 dic), ni en páginas ni en anuncios. En su lugar:
+  - página: contestar «¿cuánto cuesta?» sin cifras (de qué depende el precio, tabla de capacidades con botón «Pide el precio de esta», «te mandamos el precio por WhatsApp hoy»);
+  - anuncios nuevos en «Por capacidad y precio» que digan desde el título que el precio se manda por WhatsApp, para que quien solo quiere ver una lista no dé clic;
+  - pasar dinero a las búsquedas sin «precio» que tienen página en promedio («lavadoras industriales de ropa» 7, «secadoras industriales de ropa» 8).
 - Quick Laundry, después del viernes 11 (cuando termina la prueba del tope):
   - probar un anuncio nuevo en «Equipo» que lleve al inicio;
   - o pasar dinero de «Equipo» al grupo «Lavadoras Comerciales» de Search Marcas.
