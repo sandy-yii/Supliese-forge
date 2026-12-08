@@ -51,3 +51,38 @@ Google califica la «experiencia en la página de destino» de las palabras que 
 ## Cómo se mide
 - Cada cambio, al día siguiente, contra el promedio de la marca.
 - El nivel de calidad se revisa cada semana: la meta es pasar de «por debajo» a «promedio» en la tabla de arriba.
+
+## Revisión del nivel de calidad (8 dic, últimos 30 días, 5 cuentas)
+
+**Los anuncios casi siempre están bien:** «relevancia del anuncio» y «CTR esperado» salen en promedio o arriba. Las excepciones:
+- Kingstar «Alta capacidad»: el anuncio nuevo ya está listo.
+- Quick Laundry «Equipo», en 4 palabras: «lavadoras para negocio», «dónde comprar lavadoras industriales», «lavadoras industriales para lavandería» y «lavadoras y secadoras para lavandería».
+- Kingstar «Mangles»: «planchadora de rodillo industrial».
+
+**El problema es la página de destino.** Hay dos pruebas.
+
+**1. Gamesail bajó cuando se quitaron los precios de las páginas (18–22 nov).** Nivel de calidad por semana:
+
+| Palabra | 2 nov | 9 nov | 16 nov | 23 nov | 30 nov | 7 dic |
+|---|---|---|---|---|---|---|
+| lavadoras industriales precio | 8 (página promedio) | 8 | 7 (página por debajo) | 7 | 5 | 5 |
+| lavadoras industriales | 8 (promedio) | 7 (por debajo) | 7 | 5 | 5 | 5 |
+| lavadoras y secadoras industriales | 7 (promedio) | 7 | 7 | 7 | 6 (por debajo) | 6 |
+
+**2. Quick Laundry, misma búsqueda en dos páginas distintas («lavadoras para lavanderías», 30 días):**
+
+| Campaña | Página | Nivel de calidad | Página de destino | Clics | Costo por clic |
+|---|---|---|---|---|---|
+| Campaña Search Marcas (vieja) | supliese.com (inicio) | **8** | Promedio | 148 | **$4.70** |
+| AB · Equipo para lavandería | supliese.com/lavadoras-para-negocio | **4** | Por debajo (desde oct) | 175 | **$15.74** |
+
+**Qué hacer:**
+- Gamesail: volver a poner precios en las páginas es lo que más subiría la calificación. Está decidido esperar al 18 dic; es decisión de Sandy y del cliente. En los anuncios no se ponen precios.
+- Quick Laundry, después del viernes 11 (cuando termina la prueba del tope):
+  - probar un anuncio nuevo en «Equipo» que lleve al inicio;
+  - o pasar dinero de «Equipo» al grupo «Lavadoras Comerciales» de Search Marcas.
+  - Además, preguntar a Rodolfo qué tiene el inicio que no tenga /lavadoras-para-negocio.
+- Anuncios nuevos, uno por cuenta al día:
+  - Quick Laundry «Equipo», con las 4 búsquedas de arriba en los títulos, después del 11;
+  - Kingstar «Mangles», con «planchadora de rodillo» y «mangle de planchado».
+- Asesor de Google: el nivel de calidad lo calcula Google solo y ningún asesor lo puede cambiar a mano. Una llamada con soporte sirve como segunda opinión, nada más.
