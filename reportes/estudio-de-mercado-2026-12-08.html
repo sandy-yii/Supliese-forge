@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Estudio de mercado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Layout: una columna de lectura; tres tarjetas para comparar opciones, tabla por marca, listas de acciones */
+:root{
+  --bg:#f5f7fa; --surface:#ffffff; --ink:#1b2230; --mute:#5a6475; --line:#e1e5ec;
+  --good:#1a8a52; --good-bg:#e4f4eb; --warn:#a3520c; --warn-bg:#fcefe1; --info:#2a5fa8; --info-bg:#e6eefa;
+  --ql:#2a78d6; --ks:#eb6834; --ls:#1baf7a; --gb:#c98500; --gs:#d55181;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --body:"Source Sans 3","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12161d; --surface:#1b212b; --ink:#e8ecf2; --mute:#a0a9b8; --line:#2c3441;
+  --good:#4cc786; --good-bg:#183326; --warn:#f0a35e; --warn-bg:#3a2a1a; --info:#8db4ec; --info-bg:#1b2840;
+  --ql:#3987e5; --ks:#d95926; --ls:#199e70; --gb:#c98500; --gs:#d55181; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12161d; --surface:#1b212b; --ink:#e8ecf2; --mute:#a0a9b8; --line:#2c3441;
+  --good:#4cc786; --good-bg:#183326; --warn:#f0a35e; --warn-bg:#3a2a1a; --info:#8db4ec; --info-bg:#1b2840;
+  --ql:#3987e5; --ks:#d95926; --ls:#199e70; --gb:#c98500; --gs:#d55181; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding-block:36px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:34px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(28px,5vw,40px)}h2{font-size:24px}h3{font-size:19px}
+.eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);font-weight:700;margin:0 0 6px}
+.lead{color:var(--mute);margin:8px 0 0;max-width:64ch}
+section{display:grid;gap:12px}
+.promise{background:var(--warn-bg);border:1px solid var(--warn);border-radius:12px;padding:16px 18px;display:grid;gap:6px}
+.promise p{margin:0}
+.promise .t{font-family:var(--display);font-size:21px;color:var(--warn);font-weight:700}
+.callout{background:var(--info-bg);border-radius:12px;padding:14px 16px;display:grid;gap:6px}
+.callout p{margin:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.opt{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px;align-content:start;min-width:0}
+.opt.main{border:2px solid var(--good)}
+.opt h3{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.opt dl{margin:0;display:grid;gap:8px}
+.opt dt{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.opt dd{margin:0;font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15}
+.opt dd small{display:block;font-size:14.5px;font-weight:400;color:var(--mute);line-height:1.4}
+.opt.main dd.esp{color:var(--good)}
+.chip{display:inline-block;font-size:12.5px;font-weight:700;border-radius:20px;padding:2px 10px;white-space:nowrap;font-family:var(--body)}
+.ok{background:var(--good-bg);color:var(--good)}.inf{background:var(--info-bg);color:var(--info)}.mute{background:var(--bg);color:var(--mute);border:1px solid var(--line)}
+.tbl{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:680px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);font-size:16px;vertical-align:top}
+th{font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);font-weight:600}
+th.grp{text-align:center;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;white-space:nowrap}
+td.sep,th.sep{border-left:1px solid var(--line)}
+tfoot td{font-weight:700;border-top:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:middle}
+.note{color:var(--mute);font-size:15px;margin:0;max-width:72ch}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:14px}
+.two article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:8px;align-content:start;min-width:0}
+.two ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.two li span{color:var(--mute)}
+ul.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ul.list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+ul.list b{display:block}
+ul.list span{color:var(--mute);font-size:15.5px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+ol.steps>li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 58px;position:relative;counter-increment:s}
+ol.steps>li::before{content:counter(s);position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--info-bg);color:var(--info);font-weight:700;display:grid;place-items:center;font-size:15px}
+ol.steps b{display:block}
+ol.steps span{color:var(--mute);font-size:15.5px}
+.kw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:14px}
+.kw article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:8px;align-content:start;min-width:0}
+.kw table{min-width:0}
+.kw th,.kw td{padding:6px 0;font-size:15.5px}
+.kw td.num,.kw th.num{padding-left:12px}
+.kw .sub{color:var(--mute);font-size:14.5px;margin:0}
+.kw h3{display:flex;align-items:center}
+.look{background:var(--warn-bg);color:var(--warn)}
+.neg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.neg article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:grid;gap:6px;align-content:start;min-width:0}
+.neg b{display:block}
+.neg span{color:var(--mute);font-size:15px}
+@media (max-width:480px){body{font-size:16px}.opt dd{font-size:24px}}
+td:first-child{white-space:nowrap}
+</style>
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi .n{font-family:var(--display);font-size:34px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.kpi .l{color:var(--mute);font-size:15px}
+ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.fit table{min-width:0}
+@media (max-width:560px){.fit th,.fit td{padding:8px 6px;font-size:14px}.fit td:first-child{white-space:normal}.fit td:not(.num){overflow-wrap:break-word}.fit th{font-size:10.5px;letter-spacing:0;padding:8px 4px}.fit td{padding:8px 4px;font-size:13.5px}.fit .dot{width:8px;height:8px}.fit .dot{margin-right:4px}.fit .chip{white-space:normal}}
+</style>
+<style>
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(110px,150px) 1fr;gap:10px;align-items:center;font-size:15px}
+.track{display:flex;height:22px;border-radius:6px;overflow:hidden;background:var(--line)}
+.track span{display:block;height:100%}
+.s-ok{background:var(--good)}.s-bud{background:var(--warn)}.s-rank{background:var(--info)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.season{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;align-items:end;height:150px;padding:8px 4px 0}
+.season div{background:var(--info);border-radius:4px 4px 0 0;position:relative}
+.season div.peak{background:var(--good)}
+.mlab{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;font-size:12px;color:var(--mute);text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<p class="eyebrow">Grupo Supliese · Google Ads</p>
+<h1>Estudio de mercado: equipo para lavandería</h1>
+<p class="lead">¿Perdemos por mercado, por presupuesto o por puja? Y qué hace bien la competencia. 8 de diciembre de 2026.</p>
+</header>
+
+<div class="callout"><p><b>Respuesta corta: perdemos más por nosotros que por el mercado.</b> Las búsquedas del giro bajaron 13% este año, pero en las búsquedas donde participamos nuestros anuncios salen solo <b>34 de cada 100 veces</b>. De las que perdemos, 31 son por presupuesto y 36 por ranking (puja y calidad).</p></div>
+
+<section class="kpis">
+<div class="kpi"><div class="n">~15,800</div><div class="l">búsquedas al mes de equipo para lavandería en México (2026)</div></div>
+<div class="kpi"><div class="n">−13%</div><div class="l">contra 2025 (dic–oct). En ago–oct, −6%</div></div>
+<div class="kpi"><div class="n">34%</div><div class="l">de las búsquedas posibles en que sale nuestro anuncio</div></div>
+<div class="kpi"><div class="n">Enero</div><div class="l">el mes más fuerte del año: ~37% arriba del promedio</div></div>
+</section>
+
+<section>
+<h2>1. ¿Presupuesto o puja? Por marca</h2>
+<div class="legend"><span><i class="s-ok"></i>Sale el anuncio</span><span><i class="s-bud"></i>Se pierde por presupuesto</span><span><i class="s-rank"></i>Se pierde por ranking (puja y calidad)</span></div>
+<div class="bars"><div class="bar"><span><span class="dot" style="background:var(--gs)"></span>Gamesail</span><div class="track" role="img" aria-label="Gamesail: sale 39%, pierde 21% por presupuesto y 39% por ranking"><span class="s-ok" style="width:39%"></span><span class="s-bud" style="width:21%"></span><span class="s-rank" style="width:39%"></span></div></div><div class="bar"><span><span class="dot" style="background:var(--ks)"></span>Kingstar</span><div class="track" role="img" aria-label="Kingstar: sale 58%, pierde 13% por presupuesto y 29% por ranking"><span class="s-ok" style="width:58%"></span><span class="s-bud" style="width:13%"></span><span class="s-rank" style="width:29%"></span></div></div><div class="bar"><span><span class="dot" style="background:var(--ql)"></span>Quick Laundry</span><div class="track" role="img" aria-label="Quick Laundry: sale 15%, pierde 60% por presupuesto y 27% por ranking"><span class="s-ok" style="width:15%"></span><span class="s-bud" style="width:60%"></span><span class="s-rank" style="width:27%"></span></div></div><div class="bar"><span><span class="dot" style="background:var(--ls)"></span>Laundry Solutions</span><div class="track" role="img" aria-label="Laundry Solutions: sale 27%, pierde 22% por presupuesto y 51% por ranking"><span class="s-ok" style="width:27%"></span><span class="s-bud" style="width:22%"></span><span class="s-rank" style="width:51%"></span></div></div><div class="bar"><span><span class="dot" style="background:var(--gb)"></span>Girbau</span><div class="track" role="img" aria-label="Girbau: sale 39%, pierde 48% por presupuesto y 14% por ranking"><span class="s-ok" style="width:39%"></span><span class="s-bud" style="width:48%"></span><span class="s-rank" style="width:14%"></span></div></div></div>
+<ul class="list">
+<li><b>Gamesail, Kingstar y Laundry Solutions: los frena el ranking</b><span>La calidad de las páginas bajó. En Gamesail, desde el 16 de noviembre pierde 40–55% de las búsquedas por ranking; a inicios de noviembre era 4%.</span></li>
+<li><b>Quick Laundry y Girbau: los frena el presupuesto</b><span>«Equipo para lavandería» y «Marca Girbau» se quedan sin dinero antes de que termine el día.</span></li>
+<li><b>Competimos contra nosotros mismos</b><span>Gamesail y Quick Laundry salen en las mismas búsquedas («lavadoras industriales»). Gamesail paga $4.51 por clic y Quick Laundry $10.80. Hay que decidir qué marca se queda con esas búsquedas.</span></li>
+</ul>
+<p class="note">Del 8 de noviembre al 7 de diciembre, campañas de búsqueda de las 5 cuentas.</p>
+</section>
+
+<section>
+<h2>2. ¿Cuánta gente busca?</h2>
+<div class="tbl fit"><table>
+<thead><tr><th>Búsqueda en México</th><th class="num">Al mes (2026)</th><th class="num">Contra 2025</th></tr></thead>
+<tbody><tr><td>lavadora industrial</td><td class="num">5,145</td><td class="num">−8%</td></tr><tr><td>lavadoras industriales</td><td class="num">3,291</td><td class="num">−1%</td></tr><tr><td>lavadoras para lavandería</td><td class="num">1,855</td><td class="num">−19%</td></tr><tr><td>lavandería industrial</td><td class="num">1,436</td><td class="num">−21%</td></tr><tr><td>lavadoras industriales precio</td><td class="num">1,345</td><td class="num">−28%</td></tr><tr><td>secadora industrial</td><td class="num">827</td><td class="num">−6%</td></tr><tr><td>lavadora semi industrial</td><td class="num">687</td><td class="num">−16%</td></tr><tr><td>franquicia de lavandería</td><td class="num">399</td><td class="num">−32%</td></tr><tr><td>girbau</td><td class="num">298</td><td class="num">+5%</td></tr><tr><td>lavadoras de monedas</td><td class="num">155</td><td class="num">−32%</td></tr><tr><td>lavadora industrial LG</td><td class="num">81</td><td class="num">+22%</td></tr><tr><td>lavadora Maytag comercial</td><td class="num">55</td><td class="num">+17%</td></tr></tbody></table></div>
+<ul class="list">
+<li><b>Emprendimiento cayó más: −33%</b><span>«Poner una lavandería», «franquicia» y «negocio de lavandería». Pega sobre todo a Quick Laundry.</span></li>
+<li><b>Las marcas que vendemos suben</b><span>Girbau +5%, LG +22% y Maytag +17%.</span></li>
+</ul>
+<h3>Búsquedas por mes (promedio 2023–2025)</h3>
+<div class="season" role="img" aria-label="Enero es el mes con más búsquedas; abril y junio los más bajos"><div class="peak" style="height:100%" title="22,807"></div><div class="" style="height:77%" title="17,610"></div><div class="" style="height:74%" title="16,897"></div><div class="" style="height:64%" title="14,703"></div><div class="" style="height:67%" title="15,333"></div><div class="" style="height:68%" title="15,607"></div><div class="" style="height:74%" title="16,887"></div><div class="" style="height:72%" title="16,433"></div><div class="" style="height:74%" title="16,843"></div><div class="" style="height:82%" title="18,707"></div><div class="" style="height:86%" title="19,643"></div><div class="" style="height:82%" title="18,610"></div></div>
+<div class="mlab"><span>Ene</span><span>Feb</span><span>Mar</span><span>Abr</span><span>May</span><span>Jun</span><span>Jul</span><span>Ago</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dic</span></div>
+<p class="note">Planificador de palabras clave de Google, México, español. Google todavía no publica noviembre de 2026.</p>
+</section>
+
+<section>
+<h2>3. La competencia: lo bueno que se puede tomar</h2>
+<ul class="list"><li><b>Grupo Servex</b><span>Speed Queen. «Desde 1979». Páginas por sector (industria, gobierno, alimentos). «Habla con un ingeniero» para cotizar a la medida.</span></li><li><b>Mamut</b><span>Se presenta como fabricante en México, de 12 a 130 kg. Garantía de 1 año a la vista. Refacciones en existencia. Fichas técnicas por modelo.</span></li><li><b>Lavax</b><span>Speed Queen. Paquetes armados por tamaño de lavandería. Guías como «cómo elegir lavadoras». Un caso real con cifras.</span></li><li><b>Distribuidor Maytag</b><span>Página especial para anuncios. Paquetes cerrados. 5 años de garantía con puesta en marcha. Tiempo de entrega escrito.</span></li><li><b>Grupo Lorsa</b><span>«Desde 1954». Seis sucursales. Muchas marcas (Unimac, Milnor, Primus, Electrolux), de 6 a 320 kg. «Inicia tu lavandería con un experto».</span></li><li><b>Dexter Laundry México</b><span>Tiendas físicas y testimonios de clientes.</span></li></ul>
+<div class="tbl fit"><table>
+<thead><tr><th>Lo que muestran</th><th>Competencia</th><th>Nuestras páginas</th></tr></thead>
+<tbody><tr><td>Garantía (años)</td><td>Mamut, Maytag</td><td>Ninguna</td></tr><tr><td>Años de experiencia</td><td>Servex, Lorsa</td><td>Ninguna</td></tr><tr><td>Casos o testimonios con cifras</td><td>Lavax, Dexter</td><td>Ninguna</td></tr><tr><td>Tiempo de entrega</td><td>Maytag</td><td>Ninguna</td></tr><tr><td>Refacciones y servicio</td><td>Mamut, Lorsa</td><td>Solo Laundry Solutions</td></tr><tr><td>Paquetes armados (sin precio)</td><td>Lavax, Maytag</td><td>Ninguna</td></tr><tr><td>Ficha técnica</td><td>Mamut</td><td>Ninguna</td></tr><tr><td>Certificación ISO 9001</td><td>No la destacan</td><td>Todas ✔</td></tr></tbody></table></div>
+<p class="note">Google califica la página por la utilidad y la confianza que da. Estos elementos ayudan sin poner precios. Fuente: sitios públicos de cada empresa y revisión de 7 de nuestras páginas, 8 de diciembre.</p>
+</section>
+
+<section>
+<h2>4. Palabras clave</h2>
+<p class="note" style="color:var(--ink)">Las búsquedas importantes del giro son pocas y ya las cubrimos. Más leads van a salir de <b>aparecer más veces en las que ya tenemos</b>, no de agregar muchas nuevas. Para probar, una a la vez:</p>
+<ul class="list">
+<li><b>«lavandería industrial» · 1,436 al mes, competencia baja</b><span>Para Kingstar (hotelero e institucional), con cuidado: también la usa quien busca el servicio de lavado.</span></li>
+<li><b>«lavadoras para negocio de lavandería» · 140 al mes, subiendo</b><span>Para Quick Laundry.</span></li>
+<li><b>«lavadora profesional» · 110 al mes</b><span>Para Girbau.</span></li>
+</ul>
+</section>
+
+<section>
+<h2>5. Qué hacemos</h2>
+<ol class="steps">
+<li><b>Quick Laundry: más presupuesto a sus campañas más baratas</b><span>Search Marcas y Autoservicio, +20%, con el dinero que «Equipo» ya no gasta.</span></li>
+<li><b>Decidir quién se queda con «lavadoras industriales»</b><span>Gamesail las consigue a menos de la mitad del precio.</span></li>
+<li><b>Páginas: garantía, años de experiencia, refacciones, paquetes armados, un caso real y tiempo de entrega</b><span>Empezando por Gamesail, Kingstar «Alta capacidad» y Quick Laundry «Equipo».</span></li>
+<li><b>Preparar enero</b><span>Es el mes más fuerte: presupuestos y saldo listos antes del 1 de enero.</span></li>
+</ol>
+</section>
+
+<p class="note">Fuentes: Google Ads de las 5 marcas, Planificador de palabras clave de Google y sitios públicos de la competencia.</p>
+</div>
+</body>
+</html>
