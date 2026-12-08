@@ -3,13 +3,13 @@
 // POR QUE (24 nov al 7 dic):
 //   "Campana Search Marcas": contacto en Google a $112, pierde 26% de sus busquedas por presupuesto.
 //     Misma busqueda "lavadoras para lavanderias": aqui el clic cuesta $4.70 (calidad 8); en "Equipo", $15.74 (calidad 4).
-//   "AB · Autoservicio y monedas": contacto a $61 (el mas barato de la cuenta), pierde 21% por presupuesto.
+//   "AB \u00b7 Autoservicio y monedas": contacto a $61 (el mas barato de la cuenta), pierde 21% por presupuesto.
 // QUE HACE:
 //   "Campana Search Marcas":        $50.40 -> $60.48 (+20%).
-//   "AB · Autoservicio y monedas": $60.48 -> $72.58 (+20%).
+//   "AB \u00b7 Autoservicio y monedas": $60.48 -> $72.58 (+20%).
 //   Total: +$22.18 al dia. Sale del dinero que "Equipo para lavanderia" ya no gasta con el tope
 //   (el lun 7 gasto $171 de sus $226). Quick Laundry gasta lo mismo que antes del tope.
-// NO TOCA: "AB · Equipo para lavanderia" (sigue la prueba del tope hasta el vie 11), ni ninguna otra marca.
+// NO TOCA: "AB \u00b7 Equipo para lavanderia" (sigue la prueba del tope hasta el vie 11), ni ninguna otra marca.
 // SEGUROS:
 //   - Nada se pausa. No toca pujas, estrategias, palabras ni anuncios.
 //   - Si los presupuestos no son los de hoy o son compartidos, no hace nada.
@@ -18,8 +18,8 @@
 
 var CUENTA = '256-397-2201';
 var CAMBIOS = [
-  { nombre: 'Campaña Search Marcas', antes: 50.40, despues: 60.48 },
-  { nombre: 'AB · Autoservicio y monedas', antes: 60.48, despues: 72.58 }
+  { nombre: 'Campa\u00f1a Search Marcas', antes: 50.40, despues: 60.48 },
+  { nombre: 'AB \u00b7 Autoservicio y monedas', antes: 60.48, despues: 72.58 }
 ];
 var DESHACER = false;
 
@@ -77,6 +77,6 @@ function correr(vista) {
   var pre = vista ? 'se puede: ' : 'LISTO: ';
   lineas.forEach(function (l) { Logger.log(pre + l); });
   Logger.log('Entre las dos: ' + pesos(total0) + ' -> ' + pesos(total1) + ' al dia (' + (total1 >= total0 ? '+' : '') + pesos(total1 - total0) + ').');
-  Logger.log('"AB · Equipo para lavanderia" no se toca.');
+  Logger.log('"AB \u00b7 Equipo para lavanderia" no se toca.');
   if (!vista && !DESHACER) Logger.log('PARA DESHACER: cambia DESHACER a true y Ejecutar.');
 }
