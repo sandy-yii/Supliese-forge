@@ -175,3 +175,11 @@ Script: `campanas/salida/quick-laundry-tope-por-clic-equipo.js`. Cartera «Maxim
 - **Pendiente de Rodolfo:** medición avanzada, aviso de cookies de Girbau abajo y la respuesta al mensaje del 6 dic.
 - **Anuncios:** no poner «chat» ni «24/7», porque el chat de Sara sigue apagado.
 - Plan de la conexión GoHighLevel → Google Ads: `medicion/2026-12-07-plan-conexion-gohighlevel-google-ads.md`.
+
+### 8 dic · Quick Laundry: el tope se queda hasta el viernes 11
+
+- Sandy decidió dejar el tope de $16 en «Equipo para lavandería» hasta el viernes 11 y medir entonces.
+- Primer día completo (lun 7): 188 impresiones (antes ~70), 30 clics (~16), 2 contactos en Google (~1), gasto $171 de $226. Los términos de búsqueda son los mismos de antes.
+- La hoja trae Quick Laundry en 0 desde el vie 4, antes del tope. La página no manda avisos de Quick Laundry desde el 30 nov.
+- El viernes se mide la semana del 7 al 11 contra el promedio de la marca, con hoja, página y Google. Si no hay leads en la hoja, se deshace con DESHACER = true en `campanas/salida/quick-laundry-tope-por-clic-equipo.js`.
+- Preguntar a Eduardo si recibió WhatsApp que no anotó: Google registró 3 contactos de Quick Laundry el lun 7.
