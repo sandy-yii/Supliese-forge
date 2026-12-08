@@ -1,4 +1,4 @@
-# Estudio de mercado · equipo para lavandería en Google (8 dic 2026)
+# Estudio de mercado · lavadoras, secadoras y equipo industrial en Google (8 dic 2026)
 
 Pedido en la junta del 8 dic: saber si perdemos por mercado (menos gente buscando), por presupuesto o por puja, y revisar a la competencia para tomar lo bueno y encontrar palabras que ayuden.
 
@@ -12,39 +12,53 @@ Pedido en la junta del 8 dic: saber si perdemos por mercado (menos gente buscand
 
 **Perdemos más por nosotros que por el mercado.**
 
-- **El mercado bajó, pero poco.** Las búsquedas de equipo para lavandería en México bajaron **13%** en 2026 contra 2025 (dic–oct). En ago–oct, la baja fue de **6%**.
+- **El mercado bajó, pero poco.** En México se hacen unas **18,700 búsquedas al mes** de lo que venden las 5 marcas: lavadoras y secadoras industriales y comerciales, planchado, túnel, refacciones y servicio. Son **13% menos** en 2026 contra 2025 (dic–oct). En ago–oct, la baja fue de **5%**.
 - **En las búsquedas donde participamos, el anuncio sale 34 de cada 100 veces.** De las 66 que se pierden:
   - **31 por presupuesto:** se acabó el dinero del día;
   - **36 por ranking:** la puja y la calidad del anuncio y de la página.
 - La baja del mercado explica una parte chica. Lo grande son las búsquedas que hoy no alcanzamos.
 
-## 2. ¿Cuánta gente busca? (mercado)
+## 2. ¿Cuánta gente busca? Por línea de producto
 
-Búsquedas promedio al mes en México en 2026, con el cambio contra los mismos meses de 2025:
+Búsquedas promedio al mes en México en 2026 (dic–oct), con el cambio contra los mismos meses de 2025:
 
-| Búsqueda | Al mes | Cambio | Clic promedio | Competencia |
+| Línea de producto | Al mes | Cambio | Ago–oct | Marcas que la venden |
 |---|---|---|---|---|
-| lavadora industrial | 5,145 | −8% | $10 | Alta |
-| lavadoras industriales | 3,291 | −1% | $19 | Alta |
-| lavadoras para lavandería | 1,855 | −19% | $10 | Alta |
-| lavandería industrial | 1,436 | −21% | $34 | Baja |
-| lavadoras industriales precio | 1,345 | −28% | $10 | Alta |
-| secadora industrial | 827 | −6% | $24 | Media |
-| lavadora semi industrial | 687 | −16% | $10 | Alta |
-| franquicia de lavandería | 399 | −32% | $17 | Media |
-| girbau | 298 | +5% | $19 | Baja |
-| lavadoras de monedas | 155 | −32% | $10 | Alta |
-| lavadoras de autoservicio | 119 | −24% | $12 | Media |
-| túnel de lavado | 121 | −30% | $15 | Baja |
-| lavadora industrial LG | 81 | +22% | $10 | Alta |
-| lavadora Maytag comercial | 55 | +17% | $5 | Alta |
+| Lavadoras industriales | 10,711 | −9% | −5% | Gamesail, Kingstar, Girbau |
+| Lavadoras comerciales y semi industriales (para lavandería, de monedas) | 3,451 | −17% | −7% | Quick Laundry (LG, Maytag), Girbau |
+| Lavandería industrial y equipo en general | 1,693 | −21% | −15% | Todas |
+| **Secadoras industriales y comerciales** | 1,638 | −11% | **+15%** | Todas |
+| Túnel de lavado y centrifugadoras | 409 | −37% | −35% | Kingstar |
+| Marcas: Girbau, LG y Maytag | 400 | **+9%** | +5% | Girbau, Quick Laundry |
+| Planchado: mangles, planchadoras y dobladoras | 335 | −18% | −20% | Gamesail, Kingstar |
+| Servicio técnico y refacciones | 50* | −13% | −7% | Laundry Solutions |
+| **Suma** | **~18,700** | **−13%** | **−5%** | |
 
-**Por segmento (dic–oct, 2026 contra 2025):**
-- Equipo industrial (24 búsquedas principales): **−13%**, unas 15,800 al mes.
-- Emprendimiento («poner una lavandería», «franquicia», «negocio de lavandería»): **−33%**. Pega sobre todo a Quick Laundry, que vende a emprendedores.
-- Marcas que vendemos: Girbau +5%, LG +22% y Maytag +17%. Suben.
+*Servicio técnico: el planificador solo cuenta esas frases exactas. Las campañas de Laundry Solutions reciben muchas más búsquedas parecidas, unas 6,600 impresiones en 30 días.
 
-**Temporada:** **enero es el mes más fuerte del año**, ~37% arriba del promedio (2023–2025). Abril y junio son los más bajos. Noviembre y diciembre van ligeramente arriba del promedio.
+**Las búsquedas que más pesan:**
+
+| Búsqueda | Al mes | Cambio | Clic promedio |
+|---|---|---|---|
+| lavadora industrial | 5,145 | −8% | $10 |
+| lavadoras industriales | 3,291 | −1% | $19 |
+| lavadoras para lavandería | 1,855 | −19% | $10 |
+| lavandería industrial | 1,436 | −21% | $34 |
+| lavadoras industriales precio | 1,345 | −28% | $10 |
+| secadora industrial | 827 | −6% | $24 |
+| lavadora y secadora industrial | 763 | — | $17 |
+| lavadora semi industrial | 687 | −16% | $10 |
+| secadora industrial de ropa | 361 | sube en oct | $11 |
+| centrifugadora industrial | 288 | — | $18 |
+| lavadora Girbau | 227 | +3% | $15 |
+
+**Lo que se ve:**
+- Las **lavadoras industriales** son el grueso del mercado: casi 6 de cada 10 búsquedas.
+- Las **secadoras** son la única línea que **sube** en los últimos meses (+15% en ago–oct).
+- **Emprendimiento** («poner una lavandería», «franquicia», «negocio de lavandería») cayó **33%**. Pega sobre todo a Quick Laundry.
+- Las **marcas** que vendemos suben: Girbau, LG y Maytag.
+
+**Temporada:** **enero es el mes más fuerte** (30,140 búsquedas en ene 2025 y 24,740 en ene 2026, contra ~19,000 de un mes normal). Abril y mayo son los más bajos.
 
 ## 3. ¿Presupuesto o puja? (por marca, 8 nov – 7 dic)
 
