@@ -3,7 +3,7 @@
 Fuentes:
 - **Google Ads:** días cerrados, leídos el lunes 7 con TrueClicks.
 - **Página:** avisos de los formularios y botones de WhatsApp (Resend, solo lectura).
-- **Hoja de vendedores: FALTA.** Llega el lunes 7. Sin ella el total no está completo, porque los WhatsApp directos solo los ve la hoja.
+- **Hoja de vendedores (llegó el 8 dic): no tiene renglones del sábado 5 ni del domingo 6.** Salta del 4 al 7. Los WhatsApp del fin de semana pudieron anotarse el lunes con fecha 7 (ver `corte-2026-12-07.md`). Falta confirmarlo con los vendedores.
 
 Sin datos personales.
 
@@ -13,7 +13,7 @@ Sin datos personales.
 |---|---|---|---|
 | Avisos de la página (válidos) | 1 | 1 | **2** |
 | Contactos que registró Google | 3 | 8 | **11** |
-| Hoja de vendedores | falta | falta | **falta** |
+| Hoja de vendedores | 0 renglones | 0 renglones | **0 (por confirmar)** |
 | Clics | 229 | 246 | 475 |
 | Gasto | $1,709 | $1,845 | $3,554 |
 
@@ -21,12 +21,12 @@ Sin datos personales.
 
 | Marca | Página | Google | Hoja | Clics | Gasto |
 |---|---|---|---|---|---|
-| Gamesail | 1 | 3 | falta | 221 | $1,234 |
-| Girbau | 1 | 0 | falta | 65 | $402 |
-| Quick Laundry | 0 | 6 | falta | 111 | $850 |
-| Kingstar | 0 | 1 | falta | 47 | $838 |
-| Laundry Solutions | 0 | 1 | falta | 31 | $231 |
-| **Suma de las 5 marcas** | **2** | **11** | **falta** | **475** | **$3,554** |
+| Gamesail | 1 | 3 | 0 | 221 | $1,234 |
+| Girbau | 1 | 0 | 0 | 65 | $402 |
+| Quick Laundry | 0 | 6 | 0 | 111 | $850 |
+| Kingstar | 0 | 1 | 0 | 47 | $838 |
+| Laundry Solutions | 0 | 1 | 0 | 31 | $231 |
+| **Suma de las 5 marcas** | **2** | **11** | **0** | **475** | **$3,554** |
 
 ## Los avisos de la página
 
