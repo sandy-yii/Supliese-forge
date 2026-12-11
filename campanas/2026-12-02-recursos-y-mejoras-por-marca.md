@@ -183,3 +183,17 @@ Script: `campanas/salida/quick-laundry-tope-por-clic-equipo.js`. Cartera «Maxim
 - La hoja trae Quick Laundry en 0 desde el vie 4, antes del tope. La página no manda avisos de Quick Laundry desde el 30 nov.
 - El viernes se mide la semana del 7 al 11 contra el promedio de la marca, con hoja, página y Google. Si no hay leads en la hoja, se deshace con DESHACER = true en `campanas/salida/quick-laundry-tope-por-clic-equipo.js`.
 - Preguntar a Eduardo si recibió WhatsApp que no anotó: Google registró 3 contactos de Quick Laundry el lun 7.
+
+### 11 dic · Quick Laundry: medición del tope de $16 en «Equipo para lavandería»
+
+| Por día | Antes (23 nov–6 dic, sin el 2 dic) | Con tope (7–10 dic) |
+|---|---|---|
+| Clics | 16.9 | **33.3** |
+| Costo por clic | $16.48 | **$6.46** |
+| Gasto | $279 | **$215** |
+| Contactos de Google | 0.85 | **1.75** |
+
+- Hoja de Quick Laundry: 0 del 4 al 7 dic; 3 el 8 dic (formulario, WhatsApp y llamada, los 3 emprendedores); 0 el 9 dic; el 10 dic los vendedores no anotaron.
+- **Decisión: el tope se queda.** Dobla clics y contactos con menos gasto, y la hoja tuvo leads.
+- Ojo con `campanas/salida/quick-laundry-mas-presupuesto-marcas-y-autoservicio.js`: suponía que «Equipo» dejaba dinero sin gastar, pero el 9 y el 10 dic ya gastó todo su presupuesto ($234 y $230). Correrlo tal cual sube el gasto de la cuenta unos $22 al día. No correrlo así.
+- Costo por contacto de Google, 7–10 dic: Autoservicio $36 (7), Equipo $123 (7), Search Marcas $191 (1). Autoservicio es lo más barato y pierde por presupuesto.
